@@ -272,45 +272,6 @@ export default function DocsPage() {
             </ul>
 
 
-            {/* ────────── API REFERENCES ────────── */}
-            <h2 id="api-references" className="text-2xl font-bold text-white mb-6 uppercase tracking-widest pt-8 scroll-mt-8">API References</h2>
-            <p className="text-[#888] leading-relaxed mb-4">
-              The Stage-X control plane exposes robust, high-performance REST APIs for programmatic actuation. All endpoints are guarded by strict rate-limiting (via Upstash Redis) and require mutual TLS (mTLS) for authentication in physical deployments.
-            </p>
-            <div className="bg-[#111] border border-[#333] p-4 rounded-sm mb-8">
-              <h4 className="text-white font-semibold text-sm mb-2">Base URL</h4>
-              <code className="text-blue-400 font-mono text-sm">https://api.stage-x.space/v1</code>
-              <p className="text-[#666] text-xs mt-2">All API requests must include the <code className="bg-[#222] px-1 py-0.5 rounded text-white">Authorization: Bearer &lt;API_KEY&gt;</code> header. For sovereign deployments, replace with mTLS client certificate authentication.</p>
-            </div>
-            <div className="bg-[#111] border border-[#333] p-4 rounded-sm mb-12">
-              <h4 className="text-white font-semibold text-sm mb-2">Rate Limits</h4>
-              <table className="w-full text-left text-sm text-[#888]">
-                <thead>
-                  <tr className="border-b border-[#333]">
-                    <th className="pb-2 font-medium text-white">Tier</th>
-                    <th className="pb-2 font-medium text-white">Requests/sec</th>
-                    <th className="pb-2 font-medium text-white">Burst</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr className="border-b border-[#222]">
-                    <td className="py-2">Free</td>
-                    <td className="py-2">10</td>
-                    <td className="py-2">50</td>
-                  </tr>
-                  <tr className="border-b border-[#222]">
-                    <td className="py-2">Pro</td>
-                    <td className="py-2">1,000</td>
-                    <td className="py-2">5,000</td>
-                  </tr>
-                  <tr>
-                    <td className="py-2">Enterprise (Sovereign)</td>
-                    <td className="py-2">Unlimited</td>
-                    <td className="py-2">N/A</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
 
             {/* POST /api/dispatch */}
             <div id="api-dispatch" className="bg-[#111] border border-[#333] rounded-sm mb-8 overflow-hidden scroll-mt-8">
