@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /summit
+
+User-agent: ChatGPT-User
+Allow: /summit
+
+User-agent: Google-Extended
+Allow: /summit
+
+User-agent: ClaudeBot
+Allow: /summit

@@ -1,0 +1,85 @@
+{
+  "eventDetails": {
+    "name": "Forward Deploy Enterprises Summit",
+    "location": "Bengaluru, India",
+    "date": "August 1, 2026",
+    "status": "Upcoming",
+    "tagline": "The Sandbox Era is Over. Welcome to Production."
+  },
+  "expectations": [
+    {
+      "title": "Zero-Fluff Live Architecture Builds",
+      "description": "Watch real-time workspace orchestration using Google Antigravity to generate, test, and containerize microservices on stage."
+    },
+    {
+      "title": "Deep-Context Engineering",
+      "description": "Leverage Claude AI's massive context windows to parse legacy codebases and inject secure, compliant dev pipelines automatically."
+    },
+    {
+      "title": "Inference Optimization at Scale",
+      "description": "Deploy ultra-low latency open-source model hosting with Fireworks AI to keep agent execution loops under 500ms."
+    },
+    {
+      "title": "Production-Ready Blueprints",
+      "description": "Walk away with access to a secure repository containing the production-hardened Terraform configurations used during the live demos."
+    }
+  ],
+  "speakers": [
+    {
+      "entity": "Google Cloud",
+      "technology": "Antigravity",
+      "focus": "Agentic IDE Orchestration",
+      "deliverable": "Live multi-agent workspace generation and automated compliance checking."
+    },
+    {
+      "entity": "Anthropic",
+      "technology": "Claude 3.5",
+      "focus": "Advanced Reasoning & Large Context",
+      "deliverable": "Context parsing of enterprise environments and secure code refactoring."
+    },
+    {
+      "entity": "GitHub / Microsoft",
+      "technology": "Copilot & Codex",
+      "focus": "Inline Autocomplete & Assist",
+      "deliverable": "Next-generation Copilot workflows and IDE context boundary security."
+    },
+    {
+      "entity": "Fireworks AI",
+      "technology": "Inference Engine",
+      "focus": "Lightning-Fast Inference",
+      "deliverable": "Deploying, fine-tuning, and running open-source LLMs with sub-second response times."
+    }
+  ],
+  "agendaItems": [
+    {
+      "time": "09:00 AM",
+      "title": "The Foundation",
+      "description": "Evolution of inline coding and developer productivity.",
+      "techUsed": ["Copilot", "Codex"]
+    },
+    {
+      "time": "10:30 AM",
+      "title": "Mission Control",
+      "description": "Moving from autocomplete to managing autonomous agents across workspaces.",
+      "techUsed": ["Antigravity"]
+    },
+    {
+      "time": "01:00 PM",
+      "title": "Enterprise Brains",
+      "description": "Integrating frontier models and large context windows for complex reasoning.",
+      "techUsed": ["Claude AI"]
+    },
+    {
+      "time": "02:30 PM",
+      "title": "Production Speed",
+      "description": "Architecting zero-latency inference for open-source and custom models.",
+      "techUsed": ["Fireworks AI"]
+    },
+    {
+      "time": "04:00 PM",
+      "title": "The Forward Deployed CI/CD Pipeline",
+      "description": "Bringing the full stack together into one seamless, autonomous pipeline.",
+      "techUsed": ["All Partners"]
+    }
+  ]
+}

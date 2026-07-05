@@ -1,0 +1,8 @@
+{
+  "metadata": {
+    "annotations": {
+      "networking.gke.io/managed-certificates": "stage-x-space-cert-root-v3",
+      "ingress.gcp.kubernetes.io/pre-shared-cert": null
+    }
+  }
+}

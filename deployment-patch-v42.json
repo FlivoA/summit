@@ -1,0 +1,14 @@
+{
+  "spec": {
+    "template": {
+      "spec": {
+        "containers": [
+          {
+            "name": "frontend",
+            "image": "us-central1-docker.pkg.dev/stage-x-space/stage-x-repo/frontend:v42"
+          }
+        ]
+      }
+    }
+  }
+}

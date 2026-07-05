@@ -1,0 +1,147 @@
+{
+  "series": "Forward Deploy Enterprise AI",
+  "events": [
+    {
+      "id": "blr-2026",
+      "name": "Forward Deploy Enterprise AI Summit, Bengaluru 2026",
+      "location": "Bengaluru, India",
+      "dateISO": "2026-08-01T09:00:00+05:30",
+      "displayDate": "August 1, 2026",
+      "expectations": [
+        {
+          "title": "The Sovereign Gateway",
+          "sector": "Commercial Real Estate & Compliance",
+          "bottleneck": "18-month pre-construction delays caused by manual auditing of 1,000-page Environmental Impact Reports and localized zoning codes.",
+          "blueprint": "Air-gapped, localized AI clusters autonomously ingest municipal codes and cross-reference CAD files to flag zoning violations in seconds, entirely within a sovereign data boundary.",
+          "stack": ["Claude 3.5", "Antigravity"]
+        },
+        {
+          "title": "Edge-Compute DevSecOps",
+          "sector": "Precision Manufacturing & Heavy Industry",
+          "bottleneck": "Critical downtime triggered by micro-fractures in robotic tooling. Human engineers manually review acoustic sensor data while production lines bleed capital.",
+          "blueprint": "Ultra-low latency inference models process sensor data at the edge in under 200ms, autonomously recalibrating robotic tolerances and executing smart contracts to reroute backup materials.",
+          "stack": ["Fireworks AI", "Antigravity"]
+        },
+        {
+          "title": "Thermodynamic Grid Orchestration",
+          "sector": "Energy Grid & Resource Management",
+          "bottleneck": "Reliance on high-latency, predictive cloud dashboards for load balancing. Human operators fail to react to millisecond weather fluctuations, resulting in energy waste.",
+          "blueprint": "Multi-agent loops sitting directly on decentralized grid infrastructure autonomously buy, store, and deploy power across micro-grids based on real-time thermodynamic demands.",
+          "stack": ["Claude 3.5", "Fireworks AI", "Antigravity"]
+        }
+      ],
+      "speakers": [
+        {
+          "entity": "Google Cloud",
+          "technology": "ANTIGRAVITY",
+          "role": "Cyber-Physical Orchestration",
+          "deliverable": "Managing the metabolic efficiency of multi-agent swarms across decentralized energy grids."
+        },
+        {
+          "entity": "Anthropic",
+          "technology": "CLAUDE 3.5",
+          "role": "Sovereign Regulatory Parsing",
+          "deliverable": "Autonomous auditing of heavy municipal zoning codes and strict BFSI compliance frameworks."
+        },
+        {
+          "entity": "NVIDIA",
+          "technology": "OMNIVERSE & H100S",
+          "role": "Physical Simulation Sync",
+          "deliverable": "Maintaining zero-latency digital twins of capital-intensive manufacturing floors."
+        },
+        {
+          "entity": "Fireworks AI",
+          "technology": "FIREATTENTION",
+          "role": "Sub-Millisecond Actuation",
+          "deliverable": "Ultra-low latency edge inference for instant physical robotic recalibrations."
+        },
+        {
+          "entity": "Supabase",
+          "technology": "POSTGRESQL",
+          "role": "Edge State Persistence",
+          "deliverable": "Fault-tolerant state management for localized agents in air-gapped environments."
+        },
+        {
+          "entity": "Guest Keynote",
+          "technology": "VIREN JAIN",
+          "role": "Biological Architectures in AI",
+          "deliverable": "Applying connectome research and neural firing patterns to optimize agentic routing."
+        }
+      ],
+      "agendaItems": [
+        {
+          "time": "09:00 AM",
+          "title": "The Sovereign Gateway: Real Estate & Compliance",
+          "description": "How to architect air-gapped, sovereign AI clusters that autonomously ingest municipal zoning codes and 1,000-page environmental impact reports",
+          "techUsed": ["Data Residency", "Air-gapped Auditing"]
+        },
+        {
+          "time": "11:00 AM",
+          "title": "Edge-Compute DevSecOps: Precision Manufacturing",
+          "description": "Securing pipelines that talk directly to factory floors bypassing cloud latency to recalibrate robotic tooling instantly",
+          "techUsed": ["Zero-Latency", "Physical Security"]
+        },
+        {
+          "time": "02:00 PM",
+          "title": "Thermodynamic Grid Orchestration: Energy & Load Balancing",
+          "description": "A multi-agent orchestration loop autonomously buying, storing, and routing energy across micro-grids based on millisecond fluctuations",
+          "techUsed": ["Multi-Agent", "Complex Reasoning"]
+        },
+        {
+          "time": "04:00 PM",
+          "title": "The Rapid Autonomous Build (Live On-Stage)",
+          "description": "Watch a masterclass in rapid prototyping as lead engineers deploy natural-language agents to dynamically generate the secure infrastructure and orchestration code needed for these physical workflows",
+          "techUsed": ["Antigravity", "Infrastructure Deployment"]
+        }
+      ]
+    },
+    {
+      "id": "dxb-2026",
+      "name": "Forward Deploy Enterprise AI Summit, Dubai - 2026",
+      "location": "Dubai, UAE",
+      "venue": "Dubai Internet City",
+      "dateISO": "2026-08-15T09:00:00+04:00",
+      "displayDate": "August 15, 2026",
+      "expectations": [
+        "Sovereign AI & Data Residency: Architecting localized LLM deployments that comply with regional regulatory frameworks.",
+        "Agentic CI/CD Orchestration: Watch Antigravity generate and containerize microservices live on stage.",
+        "Edge Inference at Scale: Deploying open-source models with sub-second latency using Fireworks AI."
+      ],
+      "speakers": [],
+      "agendaItems": []
+    },
+    {
+      "id": "nyc-2026",
+      "name": "Forward Deploy Enterprise AI Summit, New York 2026",
+      "location": "New York, USA",
+      "venue": "Brooklyn Navy Yard",
+      "dateISO": "2026-09-10T09:00:00-04:00",
+      "displayDate": "September 10, 2026",
+      "expectations": ["Financial Infrastructure Automation", "High-Frequency Trading Agents"],
+      "speakers": [],
+      "agendaItems": []
+    },
+    {
+      "id": "lon-2026",
+      "name": "Forward Deploy Enterprise AI Summit, London 2026",
+      "location": "London, UK",
+      "venue": "Tobacco Dock",
+      "dateISO": "2026-10-05T09:00:00+01:00",
+      "displayDate": "October 5, 2026",
+      "expectations": ["Regulatory Compliance Agents", "Energy Grid Sub-Stations"],
+      "speakers": [],
+      "agendaItems": []
+    },
+    {
+      "id": "tyo-2026",
+      "name": "Forward Deploy Enterprise AI Summit, Tokyo 2026",
+      "location": "Tokyo, Japan",
+      "venue": "Tokyo Big Sight",
+      "dateISO": "2026-11-12T09:00:00+09:00",
+      "displayDate": "November 12, 2026",
+      "expectations": ["Advanced Robotics Actuation", "Supply Chain Orchestration"],
+      "speakers": [],
+      "agendaItems": []
+    }
+  ]
+}

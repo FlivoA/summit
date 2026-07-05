@@ -1,0 +1,36 @@
+"use client";
+
+import React from 'react';
+import Link from 'next/link';
+import { StageXLogo } from '@/components/ui/StageXLogo';
+
+export function GlobalHeader() {
+  const handleLoginClick = () => {
+    alert("Console access is currently restricted to early-access partners. Please join the waitlist.");
+  };
+
+  return (
+    <header className="sticky top-0 z-50 w-full bg-[#000000]/80 backdrop-blur-md border-b border-[#222222]">
+      <div className="flex h-16 items-center justify-between px-6 lg:px-12">
+          
+          {/* Logo */}
+          <div className="flex items-center">
+            <Link href="/" className="flex-shrink-0">
+              <StageXLogo />
+            </Link>
+          </div>
+
+          {/* Right CTA */}
+          <div className="flex items-center gap-4">
+            <button 
+              onClick={handleLoginClick}
+              className="text-sm font-medium bg-[#FFFFFF] text-[#000000] px-4 py-2 hover:bg-[#CCCCCC] transition-colors shadow-[0_0_15px_rgba(255,255,255,0.1)] hover:shadow-[0_0_25px_rgba(255,255,255,0.2)]"
+            >
+              Get Started
+            </button>
+          </div>
+
+        </div>
+    </header>
+  );
+}
