@@ -13,59 +13,153 @@
           "sector": "Commercial Real Estate & Compliance",
           "bottleneck": "18-month pre-construction delays caused by manual auditing of 1,000-page Environmental Impact Reports and localized zoning codes.",
           "blueprint": "Air-gapped, localized AI clusters autonomously ingest municipal codes and cross-reference CAD files to flag zoning violations in seconds, entirely within a sovereign data boundary.",
-          "stack": ["Claude 3.5", "Antigravity"]
+          "stack": [
+            "Claude 3.5",
+            "Antigravity"
+          ]
         },
         {
           "title": "Edge-Compute DevSecOps",
           "sector": "Precision Manufacturing & Heavy Industry",
           "bottleneck": "Critical downtime triggered by micro-fractures in robotic tooling. Human engineers manually review acoustic sensor data while production lines bleed capital.",
           "blueprint": "Ultra-low latency inference models process sensor data at the edge in under 200ms, autonomously recalibrating robotic tolerances and executing smart contracts to reroute backup materials.",
-          "stack": ["Fireworks AI", "Antigravity"]
+          "stack": [
+            "Fireworks AI",
+            "Antigravity"
+          ]
         },
         {
           "title": "Thermodynamic Grid Orchestration",
           "sector": "Energy Grid & Resource Management",
           "bottleneck": "Reliance on high-latency, predictive cloud dashboards for load balancing. Human operators fail to react to millisecond weather fluctuations, resulting in energy waste.",
           "blueprint": "Multi-agent loops sitting directly on decentralized grid infrastructure autonomously buy, store, and deploy power across micro-grids based on real-time thermodynamic demands.",
-          "stack": ["Claude 3.5", "Fireworks AI", "Antigravity"]
+          "stack": [
+            "Claude 3.5",
+            "Fireworks AI",
+            "Antigravity"
+          ]
         }
       ],
       "speakers": [
         {
           "entity": "Google Cloud",
-          "technology": "ANTIGRAVITY",
+          "technology": "Antigravity",
           "role": "Cyber-Physical Orchestration",
-          "deliverable": "Managing the metabolic efficiency of multi-agent swarms across decentralized energy grids."
+          "deliverable": "Managing thermodynamic efficiency of multi-agent workloads on edge hardware."
         },
         {
           "entity": "Anthropic",
-          "technology": "CLAUDE 3.5",
-          "role": "Sovereign Regulatory Parsing",
-          "deliverable": "Autonomous auditing of heavy municipal zoning codes and strict BFSI compliance frameworks."
-        },
-        {
-          "entity": "NVIDIA",
-          "technology": "OMNIVERSE & H100S",
-          "role": "Physical Simulation Sync",
-          "deliverable": "Maintaining zero-latency digital twins of capital-intensive manufacturing floors."
+          "technology": "Claude 3.5",
+          "role": "Autonomous Reasoning Engine",
+          "deliverable": "Parsing unstructured compliance documentation for deterministic hardware routing."
         },
         {
           "entity": "Fireworks AI",
-          "technology": "FIREATTENTION",
-          "role": "Sub-Millisecond Actuation",
-          "deliverable": "Ultra-low latency edge inference for instant physical robotic recalibrations."
+          "technology": "FireAttention",
+          "role": "Ultra-Low Latency Inference",
+          "deliverable": "Achieving sub-50ms inference on 70B parameter models for live manufacturing control."
         },
         {
-          "entity": "Supabase",
-          "technology": "POSTGRESQL",
-          "role": "Edge State Persistence",
-          "deliverable": "Fault-tolerant state management for localized agents in air-gapped environments."
+          "entity": "NVIDIA",
+          "technology": "NIM & TensorRT",
+          "role": "Physical Layer Acceleration",
+          "deliverable": "Optimizing GPU utilization and memory bandwidth for sovereign edge clusters."
         },
         {
-          "entity": "Guest Keynote",
-          "technology": "VIREN JAIN",
-          "role": "Biological Architectures in AI",
-          "deliverable": "Applying connectome research and neural firing patterns to optimize agentic routing."
+          "entity": "Meta",
+          "technology": "Llama 3 400B+",
+          "role": "Open Weights Foundation",
+          "deliverable": "Providing the base foundational weights for localized physical orchestration tuning."
+        },
+        {
+          "entity": "OpenAI",
+          "technology": "GPT-4o",
+          "role": "Multimodal Sensor Fusion",
+          "deliverable": "Ingesting raw visual and acoustic sensor data for real-time anomaly detection."
+        },
+        {
+          "entity": "Microsoft Azure",
+          "technology": "Sovereign Cloud",
+          "role": "Air-Gapped Perimeter",
+          "deliverable": "Deploying fully disconnected cloud perimeters for classified industrial assets."
+        },
+        {
+          "entity": "Groq",
+          "technology": "LPU Architecture",
+          "role": "Sub-millisecond Execution",
+          "deliverable": "Deterministic hardware execution for ultra-low latency physical actuation."
+        },
+        {
+          "entity": "Google DeepMind",
+          "technology": "Gemini 1.5 Pro",
+          "role": "Million-Token Context",
+          "deliverable": "Maintaining massive context windows for complex industrial supply chain logic."
+        },
+        {
+          "entity": "Mistral AI",
+          "technology": "Mistral Large",
+          "role": "Sovereign Deployment Specialist",
+          "deliverable": "Highly efficient reasoning pipelines designed for localized European infrastructure."
+        },
+        {
+          "entity": "Cohere",
+          "technology": "Command R+",
+          "role": "Enterprise RAG Retrieval",
+          "deliverable": "Connecting frontier models directly to internal industrial manuals and databases."
+        },
+        {
+          "entity": "Scale AI",
+          "technology": "Donovan",
+          "role": "Physical Data Structuring",
+          "deliverable": "Structuring raw IoT telemetry into high-quality training sets for fine-tuning."
+        },
+        {
+          "entity": "Palantir",
+          "technology": "AIP",
+          "role": "Defense & Heavy Industry",
+          "deliverable": "Integrating LLMs into highly regulated military and industrial environments."
+        },
+        {
+          "entity": "Databricks",
+          "technology": "DBRX",
+          "role": "Unified Analytics Edge",
+          "deliverable": "Processing high-throughput IoT streams alongside open-source LLM inference."
+        },
+        {
+          "entity": "Together AI",
+          "technology": "Inference Engine",
+          "role": "Scalable Model Routing",
+          "deliverable": "Dynamic routing of queries across mixed model swarms for optimal efficiency."
+        },
+        {
+          "entity": "CoreWeave",
+          "technology": "Sovereign GPU",
+          "role": "High-Density Compute",
+          "deliverable": "Providing the raw H100 density required for large-scale physical simulations."
+        },
+        {
+          "entity": "AWS",
+          "technology": "Inferentia / Trainium",
+          "role": "Silicon-Level Efficiency",
+          "deliverable": "Custom silicon designed for cost-effective deployment of massive model swarms."
+        },
+        {
+          "entity": "Hugging Face",
+          "technology": "TGI Edge",
+          "role": "Open Source Tooling",
+          "deliverable": "Standardizing the deployment formats for compressed edge-optimized weights."
+        },
+        {
+          "entity": "Cerebras",
+          "technology": "CS-3",
+          "role": "Wafer-Scale AI",
+          "deliverable": "Massive monolithic compute resources for training physical world simulations."
+        },
+        {
+          "entity": "AI21 Labs",
+          "technology": "Jamba",
+          "role": "State Space Models",
+          "deliverable": "Utilizing Mamba architecture for infinite context processing without memory explosion."
         }
       ],
       "agendaItems": [
@@ -73,25 +167,37 @@
           "time": "09:00 AM",
           "title": "The Sovereign Gateway: Real Estate & Compliance",
           "description": "How to architect air-gapped, sovereign AI clusters that autonomously ingest municipal zoning codes and 1,000-page environmental impact reports",
-          "techUsed": ["Data Residency", "Air-gapped Auditing"]
+          "techUsed": [
+            "Data Residency",
+            "Air-gapped Auditing"
+          ]
         },
         {
           "time": "11:00 AM",
           "title": "Edge-Compute DevSecOps: Precision Manufacturing",
           "description": "Securing pipelines that talk directly to factory floors bypassing cloud latency to recalibrate robotic tooling instantly",
-          "techUsed": ["Zero-Latency", "Physical Security"]
+          "techUsed": [
+            "Zero-Latency",
+            "Physical Security"
+          ]
         },
         {
           "time": "02:00 PM",
           "title": "Thermodynamic Grid Orchestration: Energy & Load Balancing",
           "description": "A multi-agent orchestration loop autonomously buying, storing, and routing energy across micro-grids based on millisecond fluctuations",
-          "techUsed": ["Multi-Agent", "Complex Reasoning"]
+          "techUsed": [
+            "Multi-Agent",
+            "Complex Reasoning"
+          ]
         },
         {
           "time": "04:00 PM",
           "title": "The Rapid Autonomous Build (Live On-Stage)",
           "description": "Watch a masterclass in rapid prototyping as lead engineers deploy natural-language agents to dynamically generate the secure infrastructure and orchestration code needed for these physical workflows",
-          "techUsed": ["Antigravity", "Infrastructure Deployment"]
+          "techUsed": [
+            "Antigravity",
+            "Infrastructure Deployment"
+          ]
         }
       ]
     },
@@ -117,7 +223,10 @@
       "venue": "Brooklyn Navy Yard",
       "dateISO": "2026-09-10T09:00:00-04:00",
       "displayDate": "September 10, 2026",
-      "expectations": ["Financial Infrastructure Automation", "High-Frequency Trading Agents"],
+      "expectations": [
+        "Financial Infrastructure Automation",
+        "High-Frequency Trading Agents"
+      ],
       "speakers": [],
       "agendaItems": []
     },
@@ -128,7 +237,10 @@
       "venue": "Tobacco Dock",
       "dateISO": "2026-10-05T09:00:00+01:00",
       "displayDate": "October 5, 2026",
-      "expectations": ["Regulatory Compliance Agents", "Energy Grid Sub-Stations"],
+      "expectations": [
+        "Regulatory Compliance Agents",
+        "Energy Grid Sub-Stations"
+      ],
       "speakers": [],
       "agendaItems": []
     },
@@ -139,7 +251,10 @@
       "venue": "Tokyo Big Sight",
       "dateISO": "2026-11-12T09:00:00+09:00",
       "displayDate": "November 12, 2026",
-      "expectations": ["Advanced Robotics Actuation", "Supply Chain Orchestration"],
+      "expectations": [
+        "Advanced Robotics Actuation",
+        "Supply Chain Orchestration"
+      ],
       "speakers": [],
       "agendaItems": []
     }
