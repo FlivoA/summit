@@ -20,7 +20,7 @@ export function GlobalFooter() {
             <h4 className="text-[#EEEEEE] text-sm font-semibold tracking-wider uppercase mb-4">Resources</h4>
             <ul className="space-y-3">
               <li><Link href="/docs" className="text-[#888888] hover:text-white text-sm transition-colors">Documentation</Link></li>
-              <li><a href="/docs#api-references" target="_blank" rel="noopener noreferrer" className="text-[#888888] hover:text-white text-sm transition-colors">API Reference</a></li>
+              <li><Link href="/api-references" target="_blank" className="text-[#888888] hover:text-white text-sm transition-colors">API Reference</Link></li>
               <li><Link href="/events/bengaluru" className="text-[#888888] hover:text-white text-sm transition-colors">Global Summits</Link></li>
             </ul>
           </div>
