@@ -55,7 +55,7 @@ export function HeroSection({ eventDetails }: { eventDetails: any }) {
           className="inline-block flex flex-col items-center"
         >
           <div className="text-sm md:text-base font-bold tracking-widest text-[#FFF] mb-6 drop-shadow-[0_0_10px_rgba(255,255,255,0.5)] uppercase">
-            LIVE IN {eventDetails.location} • {eventDetails.date}
+            LIVE IN {eventDetails.location} • {eventDetails.displayDate || eventDetails.date}
           </div>
           <button
             onClick={() => setIsModalOpen(true)}

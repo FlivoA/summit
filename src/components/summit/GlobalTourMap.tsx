@@ -8,8 +8,11 @@ export function GlobalTourMap({ events, activeEventId }: { events: any[], active
 
   // Approximate SVG coordinates for map markers
   const getCoordinates = (location: string) => {
-    if (location.includes('Bengaluru')) return { x: 680, y: 250 };
+    if (location.includes('San Francisco')) return { x: 180, y: 180 };
+    if (location.includes('London')) return { x: 480, y: 150 };
     if (location.includes('Dubai')) return { x: 590, y: 220 };
+    if (location.includes('Bengaluru')) return { x: 680, y: 250 };
+    if (location.includes('Singapore')) return { x: 740, y: 280 };
     return { x: 500, y: 250 }; // Default center
   };
 

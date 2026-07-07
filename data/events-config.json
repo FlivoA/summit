@@ -217,15 +217,15 @@
       "agendaItems": []
     },
     {
-      "id": "nyc-2026",
-      "name": "Forward Deploy Enterprise AI Summit, New York 2026",
-      "location": "New York, USA",
-      "venue": "Brooklyn Navy Yard",
-      "dateISO": "2026-09-10T09:00:00-04:00",
+      "id": "sfo-2026",
+      "name": "Forward Deploy Enterprise AI Summit, San Francisco 2026",
+      "location": "San Francisco, USA",
+      "venue": "Fort Mason Center",
+      "dateISO": "2026-09-10T09:00:00-07:00",
       "displayDate": "September 10, 2026",
       "expectations": [
-        "Financial Infrastructure Automation",
-        "High-Frequency Trading Agents"
+        "Silicon Valley Ecosystem Ingest: Watch elite engineers orchestrate sovereign clouds and secure air-gapped clusters live.",
+        "Zero-Trust Cloud Perimeters: Deploying isolated multi-agent workflows directly into private VPC networks."
       ],
       "speakers": [],
       "agendaItems": []
@@ -245,15 +245,15 @@
       "agendaItems": []
     },
     {
-      "id": "tyo-2026",
-      "name": "Forward Deploy Enterprise AI Summit, Tokyo 2026",
-      "location": "Tokyo, Japan",
-      "venue": "Tokyo Big Sight",
-      "dateISO": "2026-11-12T09:00:00+09:00",
+      "id": "sin-2026",
+      "name": "Forward Deploy Enterprise AI Summit, Singapore 2026",
+      "location": "Singapore",
+      "venue": "Marina Bay Sands",
+      "dateISO": "2026-11-12T09:00:00+08:00",
       "displayDate": "November 12, 2026",
       "expectations": [
-        "Advanced Robotics Actuation",
-        "Supply Chain Orchestration"
+        "Maritime & Supply Chain Agents: Orchestrating autonomous shipping container tracking and cargo routing.",
+        "Smart City Actuation: Ingesting sensor flows from microgrids to balance electricity load dynamically."
       ],
       "speakers": [],
       "agendaItems": []
