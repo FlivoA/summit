@@ -5,7 +5,7 @@ export function GlobalSummitsBanner() {
     <div className="h-full p-16 lg:p-24 bg-[#000000] flex flex-col justify-between text-center min-h-[380px]">
       <div>
         <h2 className="text-4xl lg:text-5xl font-bold mb-4">
-          Global Engineering<br/>
+          Engineering<br/>
           <span className="text-[#666]">Summits</span>
         </h2>
         <p className="text-[#888] tracking-widest uppercase text-sm mb-10">
