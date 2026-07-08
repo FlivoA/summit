@@ -159,9 +159,11 @@ export default function Home() {
 
       <ScheduleModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
       <div className="grid grid-cols-1 lg:grid-cols-3 border-t border-[#1a1a1a]">
-        <div className="flex flex-col items-center justify-center p-16 lg:p-24 bg-[#000000] border-b lg:border-b-0 lg:border-r border-[#1a1a1a] text-center">
-          <h2 className="text-4xl lg:text-5xl font-bold mb-8">Stop writing boilerplate<br/><span className="text-[#666]">Start orchestrating</span></h2>
-          <div className="flex justify-center">
+        <div className="flex flex-col justify-between p-16 lg:p-24 bg-[#000000] border-b lg:border-b-0 lg:border-r border-[#1a1a1a] text-center h-full min-h-[380px]">
+          <div>
+            <h2 className="text-4xl lg:text-5xl font-bold mb-8">Stop writing boilerplate<br/><span className="text-[#666]">Start orchestrating</span></h2>
+          </div>
+          <div className="flex justify-center mt-auto">
             <button onClick={() => setIsModalOpen(true)} className="border border-[#555] bg-transparent text-[#FFF] font-bold uppercase tracking-widest px-10 py-4 hover:bg-[#FFF] hover:text-black transition-colors">
               Start An Engagement
             </button>
