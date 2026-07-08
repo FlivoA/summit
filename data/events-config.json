@@ -78,88 +78,10 @@
           "deliverable": "Ingesting raw visual and acoustic sensor data for real-time anomaly detection."
         },
         {
-          "entity": "Microsoft Azure",
-          "technology": "Sovereign Cloud",
-          "role": "Air-Gapped Perimeter",
-          "deliverable": "Deploying fully disconnected cloud perimeters for classified industrial assets."
-        },
-        {
-          "entity": "Groq",
-          "technology": "LPU Architecture",
-          "role": "Sub-millisecond Execution",
-          "deliverable": "Deterministic hardware execution for ultra-low latency physical actuation."
-        },
-        {
           "entity": "Google DeepMind",
           "technology": "Gemini 1.5 Pro",
           "role": "Million-Token Context",
           "deliverable": "Maintaining massive context windows for complex industrial supply chain logic."
-        },
-        {
-          "entity": "Mistral AI",
-          "technology": "Mistral Large",
-          "role": "Sovereign Deployment Specialist",
-          "deliverable": "Highly efficient reasoning pipelines designed for localized European infrastructure."
-        },
-        {
-          "entity": "Cohere",
-          "technology": "Command R+",
-          "role": "Enterprise RAG Retrieval",
-          "deliverable": "Connecting frontier models directly to internal industrial manuals and databases."
-        },
-        {
-          "entity": "Scale AI",
-          "technology": "Donovan",
-          "role": "Physical Data Structuring",
-          "deliverable": "Structuring raw IoT telemetry into high-quality training sets for fine-tuning."
-        },
-        {
-          "entity": "Palantir",
-          "technology": "AIP",
-          "role": "Defense & Heavy Industry",
-          "deliverable": "Integrating LLMs into highly regulated military and industrial environments."
-        },
-        {
-          "entity": "Databricks",
-          "technology": "DBRX",
-          "role": "Unified Analytics Edge",
-          "deliverable": "Processing high-throughput IoT streams alongside open-source LLM inference."
-        },
-        {
-          "entity": "Together AI",
-          "technology": "Inference Engine",
-          "role": "Scalable Model Routing",
-          "deliverable": "Dynamic routing of queries across mixed model swarms for optimal efficiency."
-        },
-        {
-          "entity": "CoreWeave",
-          "technology": "Sovereign GPU",
-          "role": "High-Density Compute",
-          "deliverable": "Providing the raw H100 density required for large-scale physical simulations."
-        },
-        {
-          "entity": "AWS",
-          "technology": "Inferentia / Trainium",
-          "role": "Silicon-Level Efficiency",
-          "deliverable": "Custom silicon designed for cost-effective deployment of massive model swarms."
-        },
-        {
-          "entity": "Hugging Face",
-          "technology": "TGI Edge",
-          "role": "Open Source Tooling",
-          "deliverable": "Standardizing the deployment formats for compressed edge-optimized weights."
-        },
-        {
-          "entity": "Cerebras",
-          "technology": "CS-3",
-          "role": "Wafer-Scale AI",
-          "deliverable": "Massive monolithic compute resources for training physical world simulations."
-        },
-        {
-          "entity": "AI21 Labs",
-          "technology": "Jamba",
-          "role": "State Space Models",
-          "deliverable": "Utilizing Mamba architecture for infinite context processing without memory explosion."
         }
       ],
       "agendaItems": [

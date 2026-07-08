@@ -8,10 +8,9 @@ export function AuthorityTicker() {
     "Anthropic",
     "GitHub Copilot",
     "Fireworks AI",
-    "AWS",
     "OpenAI",
-    "Microsoft Azure",
-    "Vercel",
+    "NVIDIA",
+    "Meta",
   ];
 
   return (
