@@ -10,6 +10,8 @@ import { ProductPillars } from "@/components/home/ProductPillars";
 import { DeploymentTopology } from "@/components/home/DeploymentTopology";
 import { MultiCloudPortability } from "@/components/home/MultiCloudPortability";
 import { GlobalSummitsBanner } from "@/components/home/GlobalSummitsBanner";
+import { HackerSpaceBanner } from "@/components/home/HackerSpaceBanner";
+
 
 export default function Home() {
   const [activePhase, setActivePhase] = useState(1);
@@ -156,8 +158,8 @@ export default function Home() {
 
 
       <ScheduleModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
-      <div className="grid grid-cols-1 xl:grid-cols-2 border-t border-[#1a1a1a]">
-        <div className="flex flex-col items-center justify-center p-16 lg:p-24 bg-[#000000] border-b xl:border-b-0 xl:border-r border-[#1a1a1a] text-center">
+      <div className="grid grid-cols-1 lg:grid-cols-3 border-t border-[#1a1a1a]">
+        <div className="flex flex-col items-center justify-center p-16 lg:p-24 bg-[#000000] border-b lg:border-b-0 lg:border-r border-[#1a1a1a] text-center">
           <h2 className="text-4xl lg:text-5xl font-bold mb-8">Stop writing boilerplate<br/><span className="text-[#666]">Start orchestrating</span></h2>
           <div className="flex justify-center">
             <button onClick={() => setIsModalOpen(true)} className="border border-[#555] bg-transparent text-[#FFF] font-bold uppercase tracking-widest px-10 py-4 hover:bg-[#FFF] hover:text-black transition-colors">
@@ -165,7 +167,12 @@ export default function Home() {
             </button>
           </div>
         </div>
-        <GlobalSummitsBanner />
+        <div className="border-b lg:border-b-0 lg:border-r border-[#1a1a1a]">
+          <GlobalSummitsBanner />
+        </div>
+        <div>
+          <HackerSpaceBanner />
+        </div>
       </div>
     </div>
   );
