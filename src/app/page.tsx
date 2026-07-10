@@ -12,6 +12,7 @@ import { MultiCloudPortability } from "@/components/home/MultiCloudPortability";
 import { GlobalSummitsBanner } from "@/components/home/GlobalSummitsBanner";
 import { HackerSpaceBanner } from "@/components/home/HackerSpaceBanner";
 import { CustomerResults } from "@/components/home/CustomerResults";
+import { EmbeddedEngineering } from "@/components/home/EmbeddedEngineering";
 
 
 export default function Home() {
@@ -155,6 +156,7 @@ export default function Home() {
       <div className="bg-[#050505]">
         <MultiCloudPortability />
         <DeploymentTopology />
+        <EmbeddedEngineering />
       </div>
 
 

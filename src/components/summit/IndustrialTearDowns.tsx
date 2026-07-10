@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Building2, Cog, Zap, ChevronDown } from 'lucide-react';
+import { Building2, Cog, Zap } from 'lucide-react';
 import WorkflowDAG from './WorkflowDAG';
 
 interface Expectation {
@@ -14,39 +14,33 @@ interface Expectation {
 }
 
 interface IndustrialTearDownsProps {
-  expectations: Expectation[];
+  expectations: (Expectation | string)[];
 }
 
 const icons = [Building2, Cog, Zap];
 
 export default function IndustrialTearDowns({ expectations }: IndustrialTearDownsProps) {
-  const [openIndex, setOpenIndex] = useState<number | null>(0);
-
   return (
-    <section className="w-full py-20 bg-slate-950 text-slate-100 font-sans">
-      <div className="max-w-4xl mx-auto px-4 md:px-6">
-        <div className="mb-16 text-center md:text-left">
-          <h2 className="text-3xl md:text-4xl font-bold tracking-tight mb-3 text-white">
+    <section className="w-full py-24 bg-[#000000] text-[#CCCCCC] font-sans border-t border-[#222222]">
+      <div className="max-w-7xl mx-auto px-6">
+        <div className="mb-16 text-center">
+          <h2 className="text-3xl md:text-5xl font-bold tracking-tight mb-4 text-white uppercase">
             Industrial Tear-Downs
           </h2>
-          <p className="text-slate-400 text-lg md:text-xl">
+          <p className="text-[#888888] text-xs font-mono tracking-[0.2em] uppercase max-w-2xl mx-auto">
             Legacy Bottlenecks vs. Autonomous Execution
           </p>
         </div>
 
-        <div className="space-y-4">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {expectations.map((exp, index) => {
             const Icon = icons[index % icons.length] || Building2;
-            const isOpen = openIndex === index;
-
             return (
-              <WorkflowAccordionItem 
+              <WorkflowCard 
                 key={index} 
                 index={index}
                 item={exp} 
                 icon={Icon} 
-                isOpen={isOpen} 
-                onToggle={() => setOpenIndex(isOpen ? null : index)} 
               />
             );
           })}
@@ -56,158 +50,149 @@ export default function IndustrialTearDowns({ expectations }: IndustrialTearDown
   );
 }
 
-function WorkflowAccordionItem({ 
+function WorkflowCard({ 
   item, 
   icon: Icon, 
-  isOpen, 
-  onToggle,
   index
 }: { 
-  item: Expectation; 
+  item: any; 
   icon: React.ElementType; 
-  isOpen: boolean; 
-  onToggle: () => void;
   index: number;
 }) {
   const [view, setView] = useState<'bottleneck' | 'blueprint'>('bottleneck');
 
-  // Reset to bottleneck view when closing
-  React.useEffect(() => {
-    if (!isOpen) {
-      const timeout = setTimeout(() => setView('bottleneck'), 300);
-      return () => clearTimeout(timeout);
-    }
-  }, [isOpen]);
+  const isString = typeof item === 'string';
 
-  return (
-    <motion.div 
-      className={`border rounded-2xl overflow-hidden bg-slate-900 transition-colors duration-500 ${
-        isOpen 
-          ? (view === 'blueprint' ? 'border-emerald-500/50 shadow-[0_0_30px_rgba(16,185,129,0.08)]' : 'border-amber-500/50 shadow-[0_0_30px_rgba(245,158,11,0.08)]') 
-          : 'border-slate-800 hover:border-slate-700'
-      }`}
-      layout
-    >
-      <button 
-        className="w-full flex items-center justify-between p-5 md:p-6 text-left cursor-pointer focus:outline-none"
-        onClick={onToggle}
-      >
-        <div className="flex items-center gap-4 md:gap-6">
-          <div className={`p-3 md:p-4 rounded-xl transition-colors duration-500 ${
-            isOpen 
-              ? (view === 'blueprint' ? 'bg-emerald-500/20 text-emerald-400' : 'bg-amber-500/20 text-amber-400') 
-              : 'bg-slate-800 text-slate-400'
-          }`}>
-            <Icon className="w-6 h-6 md:w-7 md:h-7" />
+  if (isString) {
+    const hasColon = item.includes(':');
+    const title = hasColon ? item.split(':')[0] : item;
+    const description = hasColon ? item.substring(item.indexOf(':') + 1).trim() : '';
+
+    return (
+      <div className="border border-[#222222] bg-[#050505] hover:bg-[#111111] p-6 rounded transition-all duration-300 flex flex-col min-h-[280px]">
+        <div className="flex items-center gap-4 mb-6">
+          <div className="p-3 bg-[#111111] text-[#888888] border border-[#222222]">
+            <Icon className="w-6 h-6" />
           </div>
           <div>
-            <h3 className={`text-lg md:text-xl font-semibold transition-colors duration-300 ${isOpen ? 'text-white' : 'text-slate-200'}`}>
-              {item.title}
+            <h3 className="text-lg font-bold text-white uppercase tracking-wide leading-snug">
+              {title}
             </h3>
-            <p className="text-sm text-slate-500 font-medium mt-1">{item.sector}</p>
           </div>
         </div>
-        <div className="flex items-center justify-center p-2">
-          <ChevronDown className={`w-6 h-6 text-slate-400 transition-transform duration-300 ${isOpen ? 'rotate-180' : ''}`} />
-        </div>
-      </button>
-
-      <AnimatePresence>
-        {isOpen && (
-          <motion.div
-            initial={{ height: 0, opacity: 0 }}
-            animate={{ height: 'auto', opacity: 1 }}
-            exit={{ height: 0, opacity: 0 }}
-            transition={{ duration: 0.3, ease: "easeInOut" }}
-            className="overflow-hidden"
-          >
-            <div className="p-5 md:p-8 pt-0 border-t border-slate-800/50">
-              
-              {/* Toggle Switch */}
-              <div className="flex bg-slate-950 rounded-full p-1 border border-slate-800 my-6 w-full max-w-sm">
-                <button 
-                  className={`flex-1 text-sm py-2.5 rounded-full transition-all duration-300 ${
-                    view === 'bottleneck' 
-                      ? 'bg-amber-500/20 text-amber-400 font-semibold shadow-[0_0_15px_rgba(245,158,11,0.15)]' 
-                      : 'text-slate-400 hover:text-slate-200'
-                  }`}
-                  onClick={() => setView('bottleneck')}
-                >
-                  Legacy Bottleneck
-                </button>
-                <button 
-                  className={`flex-1 text-sm py-2.5 rounded-full transition-all duration-300 ${
-                    view === 'blueprint' 
-                      ? 'bg-emerald-500/20 text-emerald-400 font-semibold shadow-[0_0_15px_rgba(16,185,129,0.15)]' 
-                      : 'text-slate-400 hover:text-slate-200'
-                  }`}
-                  onClick={() => setView('blueprint')}
-                >
-                  Autonomous Blueprint
-                </button>
-              </div>
-
-              {/* Dynamic Content */}
-              <div className="relative min-h-[160px]">
-                <AnimatePresence mode="wait">
-                  {view === 'bottleneck' ? (
-                    <motion.div
-                      key="bottleneck"
-                      initial={{ opacity: 0, x: -10 }}
-                      animate={{ opacity: 1, x: 0 }}
-                      exit={{ opacity: 0, x: 10 }}
-                      transition={{ duration: 0.2 }}
-                      className="flex flex-col h-full"
-                    >
-                      <h4 className="text-lg font-bold text-amber-500 mb-3 flex items-center gap-2">
-                        <div className="w-2 h-2 rounded-full bg-amber-500 animate-pulse" />
-                        The Problem
-                      </h4>
-                      <p className="text-slate-300 md:text-lg leading-relaxed">
-                        {item.bottleneck}
-                      </p>
-                    </motion.div>
-                  ) : (
-                    <motion.div
-                      key="blueprint"
-                      initial={{ opacity: 0, x: 10 }}
-                      animate={{ opacity: 1, x: 0 }}
-                      exit={{ opacity: 0, x: -10 }}
-                      transition={{ duration: 0.2 }}
-                      className="flex flex-col h-full"
-                    >
-                      <h4 className="text-lg font-bold text-emerald-400 mb-3 flex items-center gap-2">
-                        <Zap className="w-4 h-4 text-emerald-400" />
-                        The Solution
-                      </h4>
-                      <p className="text-slate-300 md:text-lg leading-relaxed">
-                        {item.blueprint}
-                      </p>
-
-                      <WorkflowDAG activeIndex={index} />
-                      
-                      {/* Stack */}
-                      <div className="mt-auto pt-4 border-t border-slate-800">
-                        <div className="flex flex-wrap gap-2">
-                          {item.stack.map((tech, idx) => (
-                            <span 
-                              key={idx} 
-                              className="text-xs px-3 py-1.5 rounded-lg bg-emerald-500/10 text-emerald-300 border border-emerald-500/30 shadow-[0_0_15px_rgba(16,185,129,0.15)] font-mono tracking-tight"
-                            >
-                              {tech}
-                            </span>
-                          ))}
-                        </div>
-                      </div>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
-              </div>
-
-            </div>
-          </motion.div>
+        {description && (
+          <p className="text-[#888888] text-sm leading-relaxed mt-2">
+            {description}
+          </p>
         )}
-      </AnimatePresence>
-    </motion.div>
+      </div>
+    );
+  }
+
+  return (
+    <div 
+      className={`border p-6 bg-[#050505] transition-all duration-300 flex flex-col min-h-[500px] ${
+        view === 'blueprint' 
+          ? 'border-white/40 shadow-[0_0_30px_rgba(255,255,255,0.03)]' 
+          : 'border-[#222222] hover:border-[#444444]'
+      }`}
+    >
+      <div className="flex items-center gap-4 mb-6">
+        <div className={`p-3 border transition-colors duration-300 ${
+          view === 'blueprint' ? 'bg-[#111111] text-white border-white/20' : 'bg-[#111111] text-[#888888] border-[#222222]'
+        }`}>
+          <Icon className="w-6 h-6" />
+        </div>
+        <div>
+          <h3 className="text-lg font-bold text-white uppercase tracking-wide leading-snug">
+            {item.title}
+          </h3>
+          <p className="text-[10px] text-[#888888] font-mono tracking-wider uppercase mt-1">{item.sector}</p>
+        </div>
+      </div>
+
+      {/* Toggle Switch */}
+      <div className="flex bg-[#000000] p-1 border border-[#222222] mb-6 w-full">
+        <button 
+          className={`flex-1 text-[10px] font-mono py-2 uppercase tracking-wider transition-all duration-300 ${
+            view === 'bottleneck' 
+              ? 'bg-white text-black font-bold' 
+              : 'text-[#888888] hover:text-white'
+          }`}
+          onClick={() => setView('bottleneck')}
+        >
+          Legacy Bottleneck
+        </button>
+        <button 
+          className={`flex-1 text-[10px] font-mono py-2 uppercase tracking-wider transition-all duration-300 ${
+            view === 'blueprint' 
+              ? 'bg-white text-black font-bold' 
+              : 'text-[#888888] hover:text-white'
+          }`}
+          onClick={() => setView('blueprint')}
+        >
+          Autonomous Blueprint
+        </button>
+      </div>
+
+      {/* Dynamic Content */}
+      <div className="flex-grow flex flex-col">
+        <AnimatePresence mode="wait">
+          {view === 'bottleneck' ? (
+            <motion.div
+              key="bottleneck"
+              initial={{ opacity: 0, y: 5 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -5 }}
+              transition={{ duration: 0.15 }}
+              className="flex flex-col flex-grow"
+            >
+              <h4 className="text-[10px] font-mono tracking-widest text-[#888888] mb-3 uppercase flex items-center gap-2">
+                <div className="w-1.5 h-1.5 bg-white animate-pulse" />
+                The Problem
+              </h4>
+              <p className="text-[#CCCCCC] text-sm leading-relaxed">
+                {item.bottleneck}
+              </p>
+            </motion.div>
+          ) : (
+            <motion.div
+              key="blueprint"
+              initial={{ opacity: 0, y: 5 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -5 }}
+              transition={{ duration: 0.15 }}
+              className="flex flex-col flex-grow"
+            >
+              <h4 className="text-[10px] font-mono tracking-widest text-white mb-3 uppercase flex items-center gap-2">
+                <Zap className="w-3.5 h-3.5 text-white" />
+                The Solution
+              </h4>
+              <p className="text-[#CCCCCC] text-sm leading-relaxed mb-4">
+                {item.blueprint}
+              </p>
+
+              <div className="mt-auto">
+                <WorkflowDAG activeIndex={index} className="h-[200px]" />
+              </div>
+            </motion.div>
+          )}
+        </AnimatePresence>
+      </div>
+
+      {/* Stack */}
+      <div className="mt-6 pt-4 border-t border-[#222222]">
+        <div className="flex flex-wrap gap-1.5">
+          {item.stack.map((tech: string, idx: number) => (
+            <span 
+              key={idx} 
+              className="text-[10px] px-2.5 py-1 bg-[#111111] text-[#CCCCCC] border border-[#222222] font-mono tracking-tight"
+            >
+              {tech}
+            </span>
+          ))}
+        </div>
+      </div>
+    </div>
   );
 }

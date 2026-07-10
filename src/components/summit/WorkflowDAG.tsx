@@ -103,33 +103,26 @@ const Dags = [
   }
 ];
 
-export default function WorkflowDAG({ activeIndex = 0 }: { activeIndex?: number }) {
-  const [currentStep, setCurrentStep] = useState(0);
-  const [isRunning, setIsRunning] = useState(false);
+export default function WorkflowDAG({ activeIndex = 0, className = "h-[380px]" }: { activeIndex?: number; className?: string }) {
+  const [currentStep, setCurrentStep] = useState(1);
 
   const dag = useMemo(() => Dags[activeIndex] || Dags[0], [activeIndex]);
 
   useEffect(() => {
-    setCurrentStep(0);
-    setIsRunning(false);
-  }, [activeIndex]);
-
-  const runSimulation = () => {
-    if (isRunning) return;
-    setIsRunning(true);
     setCurrentStep(1);
-
-    let step = 1;
+    
     const maxSteps = 6; 
     const interval = setInterval(() => {
-      step++;
-      setCurrentStep(step);
-      if (step > maxSteps) {
-        clearInterval(interval);
-        setIsRunning(false);
-      }
-    }, 800);
-  };
+      setCurrentStep((prev) => {
+        if (prev >= maxSteps) {
+          return 1;
+        }
+        return prev + 1;
+      });
+    }, 1000);
+
+    return () => clearInterval(interval);
+  }, [activeIndex]);
 
   const edges = useMemo(() => {
     return dag.edges.map((e) => {
@@ -165,7 +158,7 @@ export default function WorkflowDAG({ activeIndex = 0 }: { activeIndex?: number 
   }, [dag, currentStep]);
 
   return (
-    <div className="w-full h-[380px] relative rounded-xl border border-slate-800 bg-slate-950/80 overflow-hidden mt-6 mb-4">
+    <div className={`w-full relative rounded-xl border border-slate-800 bg-slate-950/80 overflow-hidden mt-6 mb-4 ${className}`}>
       <ReactFlow
         nodes={dag.nodes}
         edges={edges}
@@ -181,17 +174,6 @@ export default function WorkflowDAG({ activeIndex = 0 }: { activeIndex?: number 
       >
         <Background color="#1e293b" gap={24} size={1.5} />
       </ReactFlow>
-      
-      <div className="absolute top-4 right-4 z-10">
-        <button
-          onClick={runSimulation}
-          disabled={isRunning}
-          className="flex items-center gap-2 px-4 py-2 bg-slate-900 hover:bg-slate-800 disabled:opacity-50 disabled:cursor-not-allowed text-slate-200 text-xs font-mono rounded-md border border-slate-700 transition-colors shadow-lg"
-        >
-          <Play className="w-3.5 h-3.5 text-emerald-400" />
-          {isRunning ? 'SIMULATING...' : 'RUN SIMULATION'}
-        </button>
-      </div>
     </div>
   );
 }
