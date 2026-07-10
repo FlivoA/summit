@@ -4,7 +4,6 @@ import { promises as fs } from 'fs';
 import path from 'path';
 import { HeroSection } from '@/components/summit/HeroSection';
 import { RetrospectiveSection } from '@/components/summit/RetrospectiveSection';
-import { GlobalTourMap } from '@/components/summit/GlobalTourMap';
 import IndustrialTearDowns from '@/components/summit/IndustrialTearDowns';
 import { SpeakersGrid } from '@/components/summit/SpeakersGrid';
 import { ScheduleTimeline } from '@/components/summit/ScheduleTimeline';
@@ -83,7 +82,6 @@ export default async function LocationEventPage({ params }: { params: Promise<{ 
         <HeroSection eventDetails={activeEvent} />
         <GenerativeSeoBlock activeEvent={activeEvent} />
         <RetrospectiveSection />
-        <GlobalTourMap events={configData.events} activeEventId={activeEvent.id} />
         <IndustrialTearDowns expectations={activeEvent.expectations} />
         
         {activeEvent.speakers && activeEvent.speakers.length > 0 && (

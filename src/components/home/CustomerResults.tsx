@@ -17,7 +17,7 @@ const ShellLogo = () => (
 );
 
 const USAFLogo = () => (
-  <svg viewBox="0 0 100 28" className="h-7 fill-white" aria-hidden="true">
+  <svg viewBox="0 0 130 28" className="h-7 fill-white" aria-hidden="true">
     {/* Stylized USAF wings and star */}
     <path d="M12 2L4 18h5l3-6 3 6h5L12 2zm0 8l-2 4h4l-2-4z" />
     <text x="26" y="18" fontFamily="sans-serif" fontWeight="900" fontSize="11" fill="currentColor" letterSpacing="0.05em">U.S. AIR FORCE</text>
@@ -25,7 +25,7 @@ const USAFLogo = () => (
 );
 
 const GPLogo = () => (
-  <svg viewBox="0 0 120 24" className="h-6 fill-white" aria-hidden="true">
+  <svg viewBox="0 0 140 24" className="h-6 fill-white" aria-hidden="true">
     {/* stylized GP tree logo and text */}
     <path d="M10 2v14h4v2H6v-2h2V2h2zm4 4c0-2.2 1.8-4 4-4s4 1.8 4 4-1.8 4-4 4h-4V6zm4-2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z" />
     <text x="28" y="16" fontFamily="sans-serif" fontWeight="900" fontSize="11" fill="currentColor" letterSpacing="0.05em">Georgia-Pacific</text>

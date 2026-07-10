@@ -15,6 +15,7 @@ export function SpeakersGrid({ speakers }: { speakers: any[] }) {
           {speakers.map((speaker, index) => {
             // Generate fallback monogram based on the first letter of the entity
             const monogram = speaker.entity.charAt(0).toUpperCase();
+            const isDeepMind = speaker.entity === "Google DeepMind";
 
             return (
               <motion.div 
@@ -23,7 +24,9 @@ export function SpeakersGrid({ speakers }: { speakers: any[] }) {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.1 }}
-                className="flex flex-col items-center text-center p-6 border border-[#222] bg-[#050505] hover:bg-[#111] transition-colors"
+                className={`flex flex-col items-center text-center p-6 border border-[#222] bg-[#050505] hover:bg-[#111] transition-colors ${
+                  isDeepMind ? 'md:col-span-2 lg:col-span-1 lg:col-start-2 md:max-w-[350px] md:mx-auto md:w-full lg:max-w-none' : ''
+                }`}
               >
                 {/* Fallback Monogram Avatar */}
                 <div className="w-24 h-24 rounded-full bg-[#1A1A1A] border-2 border-[#333] flex items-center justify-center mb-6 shadow-inner relative overflow-hidden group">
