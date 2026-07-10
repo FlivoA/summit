@@ -25,7 +25,7 @@ export function ProductPillars() {
   ];
 
   return (
-    <section className="w-full max-w-7xl mx-auto px-6 py-32">
+    <section className="w-full max-w-5xl mx-auto px-6 py-32">
       <div className="mb-20">
         <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">Foundational Infrastructure <br/>for Specialized Intelligence</h2>
         <p className="text-xl text-[#888888] max-w-3xl">

@@ -1,109 +1,132 @@
 "use client";
 
 import React from 'react';
-import { ArrowUpRight, ShieldCheck, Database, Zap, Cpu } from 'lucide-react';
+
+// Custom corporate SVG logos
+const HolcimLogo = () => (
+  <svg viewBox="0 0 100 24" className="h-6 fill-white" aria-hidden="true">
+    <path d="M10 2c-4.4 0-8 3.6-8 8s3.6 8 8 8 8-3.6 8-8-3.6-8-8-8zm0 13c-2.8 0-5-2.2-5-5s2.2-5 5-5 5 2.2 5 5-2.2 5-5 5z" />
+    <text x="24" y="16" fontFamily="sans-serif" fontWeight="900" fontSize="14" fill="currentColor" letterSpacing="0.05em">HOLCIM</text>
+  </svg>
+);
+
+const ShellLogo = () => (
+  <svg viewBox="0 0 24 24" className="h-7 fill-white" aria-hidden="true">
+    <path d="M12 2C6.5 2 2 6.5 2 12c0 4 2.4 7.4 5.8 9l.2-2.5c-.7-.4-1.3-.9-1.8-1.5-.9-1.1-1.2-2.6-.9-4 .3-1.4 1.2-2.6 2.5-3.2.4-.2.8-.3 1.2-.4l1.3 5.4c-.4.4-.7 1-1 1.6l-.1 1.6c2.4.6 5 .6 7.4 0l-.1-1.6c-.3-.6-.6-1.2-1-1.6l1.3-5.4c.4.1.8.2 1.2.4 1.3.6 2.2 1.8 2.5 3.2.3 1.4 0 2.9-.9 4-.5.6-1.1 1.1-1.8 1.5l.2 2.5c3.4-1.6 5.8-5 5.8-9 0-5.5-4.5-10-10-10zm0 3c.6 0 1.2.1 1.8.3L12.5 10H11.5L10.2 5.3c.6-.2 1.2-.3 1.8-.3z" />
+  </svg>
+);
+
+const USAFLogo = () => (
+  <svg viewBox="0 0 100 28" className="h-7 fill-white" aria-hidden="true">
+    {/* Stylized USAF wings and star */}
+    <path d="M12 2L4 18h5l3-6 3 6h5L12 2zm0 8l-2 4h4l-2-4z" />
+    <text x="26" y="18" fontFamily="sans-serif" fontWeight="900" fontSize="11" fill="currentColor" letterSpacing="0.05em">U.S. AIR FORCE</text>
+  </svg>
+);
+
+const GPLogo = () => (
+  <svg viewBox="0 0 120 24" className="h-6 fill-white" aria-hidden="true">
+    {/* stylized GP tree logo and text */}
+    <path d="M10 2v14h4v2H6v-2h2V2h2zm4 4c0-2.2 1.8-4 4-4s4 1.8 4 4-1.8 4-4 4h-4V6zm4-2c-1.1 0-2 .9-2 2s.9 2 2 2 2-.9 2-2-.9-2-2-2z" />
+    <text x="28" y="16" fontFamily="sans-serif" fontWeight="900" fontSize="11" fill="currentColor" letterSpacing="0.05em">Georgia-Pacific</text>
+  </svg>
+);
+
+const ConEdLogo = () => (
+  <svg viewBox="0 0 100 24" className="h-6 fill-white" aria-hidden="true">
+    {/* conEdison style */}
+    <circle cx="10" cy="12" r="8" fill="none" stroke="currentColor" strokeWidth="2.5" />
+    <path d="M8 12h4m-2-2v4" stroke="currentColor" strokeWidth="2.5" />
+    <text x="24" y="16" fontFamily="sans-serif" fontWeight="bold" fontSize="13" fill="currentColor" letterSpacing="-0.02em">conEdison</text>
+  </svg>
+);
+
+const BakerHughesLogo = () => (
+  <svg viewBox="0 0 120 24" className="h-6 fill-white" aria-hidden="true">
+    {/* Baker Hughes interlocking chevrons and text */}
+    <path d="M4 6l6 6-6 6M10 6l6 6-6 6" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" />
+    <text x="24" y="16" fontFamily="sans-serif" fontWeight="bold" fontSize="11" fill="currentColor" letterSpacing="0.02em">Baker Hughes</text>
+  </svg>
+);
 
 export function CustomerResults() {
   const results = [
     {
-      client: "Shell",
-      industry: "Energy",
-      stat: "13,000+",
-      label: "Equipment Monitored Globally",
-      description: "Scale predictive maintenance across global assets, minimizing unplanned downtime and optimizing security protocols.",
-      outcome: "Hundreds of Millions in Economic Value",
-      icon: Cpu,
+      logo: HolcimLogo,
+      title: "Holcim Redefines the Future of Building with Enterprise AI",
+      image: "/images/customers/holcim_facility.png"
     },
     {
-      client: "Con Edison",
-      industry: "Utilities",
-      stat: "$854M+",
-      label: "Identified Annual Benefits",
-      description: "AMI Operations optimization, consolidating 800B+ data points from 27 source systems into a single-pane runtime.",
-      outcome: "80% Analyst Productivity Increase",
-      icon: Database,
+      logo: ShellLogo,
+      title: "Shell Chooses Stage-X to Digitally Transform Shell",
+      image: "/images/customers/shell_offshore.png"
     },
     {
-      client: "U.S. Air Force",
-      industry: "Defense",
-      stat: "40%",
-      label: "Reduction in Unscheduled Maintenance",
-      description: "Predictive maintenance and contested logistics models, forecasting supply-chain bottlenecks 120 days in advance.",
-      outcome: "6% Mission Capability Increase",
-      icon: ShieldCheck,
+      logo: USAFLogo,
+      title: "U.S. Air Force Increases Aircraft Readiness Using Stage-X Readiness",
+      image: "/images/customers/usaf_fighter.png"
     },
     {
-      client: "Enel",
-      industry: "Power Grid",
-      stat: "47M+",
-      label: "Smart Sensors Integrated",
-      description: "Unified virtual data lake enabling real-time consumption forecasting, load balancing, and edge-grid analytics.",
-      outcome: "15-Minute Increment Forecasting",
-      icon: Zap,
+      logo: GPLogo,
+      title: "Georgia-Pacific Optimizes Production and Asset Health",
+      image: "/images/customers/gp_factory.png"
+    },
+    {
+      logo: ConEdLogo,
+      title: "Con Edison Transforms Energy Efficiency and Grid Reliability",
+      image: "/images/customers/coned_skyline.png"
+    },
+    {
+      logo: BakerHughesLogo,
+      title: "Baker Hughes Scales Predictive Maintenance Across Operations",
+      image: "/images/customers/baker_refinery.png"
     }
   ];
 
   return (
-    <section className="w-full max-w-7xl mx-auto px-6 py-32 border-t border-[#111111]">
+    <section className="w-full max-w-5xl mx-auto px-6 py-32 border-t border-[#111111]">
       <div className="mb-20">
         <div className="flex items-center space-x-4 mb-6">
-          <div className="h-[2px] w-8 bg-[#3b82f6]"></div>
-          <p className="text-xs tracking-[0.2em] text-[#3b82f6] uppercase font-semibold">
-            Realized Impact
+          <div className="h-[2px] w-8 bg-white"></div>
+          <p className="text-xs tracking-[0.2em] text-[#888888] uppercase font-semibold">
+            Proven Performance
           </p>
         </div>
         <h2 className="text-4xl md:text-5xl font-bold text-white mb-6">
-          Driving Results<br/>
-          <span className="text-[#666]">for Customers</span>
+          Driving Results for Customers
         </h2>
         <p className="text-xl text-[#888888] max-w-3xl">
-          Turnkey Enterprise AI applications delivering targeted economic value and operational resilience at global scale.
+          Leading enterprises globally deploy specialized AI infrastructure to realize massive bottom-line value.
         </p>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
         {results.map((result, index) => {
-          const Icon = result.icon;
+          const Logo = result.logo;
           return (
             <div 
               key={index} 
-              className="group border border-[#222222] bg-[#050505] p-8 hover:bg-[#111111] hover:border-[#444444] transition-all duration-300 relative overflow-hidden flex flex-col justify-between min-h-[420px]"
+              className="group flex flex-col bg-[#161616] border border-[#222222] overflow-hidden hover:border-[#444444] transition-all duration-300"
             >
-              {/* Subtle hover gradient top border */}
-              <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-[#3b82f6] to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-              
-              <div>
-                <div className="flex justify-between items-start mb-6">
-                  <span className="text-xs font-mono text-[#666] tracking-[0.15em] uppercase">
-                    {result.client} • {result.industry}
-                  </span>
-                  <Icon className="w-4 h-4 text-[#444] group-hover:text-[#3b82f6] transition-colors" />
-                </div>
-
-                <div className="mb-4">
-                  <span className="text-5xl md:text-6xl font-bold text-white tracking-tight group-hover:text-[#3b82f6] transition-colors">
-                    {result.stat}
-                  </span>
-                </div>
-
-                <h4 className="text-lg font-semibold text-[#EEEEEE] mb-3 leading-snug">
-                  {result.label}
-                </h4>
-
-                <p className="text-[#777777] text-sm leading-relaxed group-hover:text-[#AAAAAA] transition-colors mb-6">
-                  {result.description}
-                </p>
+              {/* Top: Image Panel */}
+              <div className="relative aspect-video overflow-hidden bg-[#0A0A0A]">
+                <img 
+                  src={result.image} 
+                  alt={result.title} 
+                  className="w-full h-full object-cover opacity-85 group-hover:opacity-100 group-hover:scale-[1.03] transition-all duration-500" 
+                />
               </div>
 
-              <div className="border-t border-[#1a1a1a] pt-4 mt-auto">
-                <span className="text-[10px] font-mono text-[#666] uppercase tracking-wider block mb-1">
-                  Targeted Outcome
-                </span>
-                <div className="flex justify-between items-center">
-                  <span className="text-xs font-bold text-white group-hover:text-white">
-                    {result.outcome}
-                  </span>
-                  <ArrowUpRight className="w-3.5 h-3.5 text-[#444] group-hover:text-white transition-colors" />
+              {/* Bottom: Text Content Panel */}
+              <div className="p-8 flex flex-col justify-between flex-grow min-h-[180px]">
+                <div>
+                  <div className="text-white flex items-center mb-6">
+                    <Logo />
+                  </div>
+
+                  <h3 className="text-xl font-bold text-white leading-snug tracking-tight mb-2 group-hover:text-gray-300 transition-colors">
+                    {result.title}
+                  </h3>
                 </div>
               </div>
             </div>

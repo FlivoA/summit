@@ -43,7 +43,7 @@ export default function Home() {
 
           {/* Description */}
           <p className="text-lg md:text-xl text-[#767676] leading-relaxed max-w-2xl mb-12">
-            The sandbox era is over Join elite AI Architects deploying multi-agent infrastructure into high-margin physical industries—from sovereign real estate compliance to zero-latency precision manufacturing
+            The sandbox era is over. Join elite AI Architects deploying multi-agent infrastructure into high-margin physical industries—from sovereign real estate compliance to zero-latency precision manufacturing.
           </p>
 
           {/* Buttons */}
@@ -76,9 +76,9 @@ export default function Home() {
           <div>
             <h2 className="text-4xl font-bold mb-8">Architected for<br/><span className="text-[#888]">Zero Trust</span></h2>
             <p className="text-[#666] leading-relaxed mb-6 text-lg">
-              When working with sovereign data, you cannot rely on public API endpoints 
+              When working with sovereign data, you cannot rely on public API endpoints. 
               We use <strong className="text-white">orchestrator space</strong> to provision isolated, 
-              single-tenant clusters directly onto your own cloud perimeter
+              single-tenant clusters directly onto your own cloud perimeter.
             </p>
             <div className="space-y-4">
               <div className="border border-[#222] p-4 bg-[#0A0A0A]">
@@ -103,7 +103,7 @@ export default function Home() {
         <div className="max-w-5xl mx-auto px-6">
           <div className="flex flex-col items-center text-center mb-16">
             <h2 className="text-3xl font-bold mb-4">The Implementation Protocol</h2>
-            <p className="text-[#666] max-w-xl">We don't do consultants We deploy engineers Here is the operational sequence</p>
+            <p className="text-[#666] max-w-xl">We don't do consultants. We deploy engineers. Here is the operational sequence.</p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -131,7 +131,7 @@ export default function Home() {
               </div>
               <h3 className="text-xl font-bold mb-2">Orchestration</h3>
               <p className="text-[#666] text-sm leading-relaxed">
-                Multi-agent generation of the routing logic Anthropic Claude parses context while Fireworks handles raw throughput
+                Multi-agent generation of the routing logic. Anthropic Claude parses context while Fireworks handles raw throughput.
               </p>
             </div>
 
@@ -145,7 +145,7 @@ export default function Home() {
               </div>
               <h3 className="text-xl font-bold mb-2">Production Hand-off</h3>
               <p className="text-[#666] text-sm leading-relaxed">
-                CI/CD pipelines are locked Weight tensors are frozen We hand over the keys to the cluster and exit the VPC
+                CI/CD pipelines are locked. Weight tensors are frozen. We hand over the keys to the cluster and exit the VPC.
               </p>
             </div>
           </div>
