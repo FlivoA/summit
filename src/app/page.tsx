@@ -11,6 +11,7 @@ import { DeploymentTopology } from "@/components/home/DeploymentTopology";
 import { MultiCloudPortability } from "@/components/home/MultiCloudPortability";
 import { GlobalSummitsBanner } from "@/components/home/GlobalSummitsBanner";
 import { HackerSpaceBanner } from "@/components/home/HackerSpaceBanner";
+import { CustomerResults } from "@/components/home/CustomerResults";
 
 
 export default function Home() {
@@ -67,6 +68,7 @@ export default function Home() {
 
       <AuthorityTicker />
       <ProductPillars />
+      <CustomerResults />
 
       {/* Deep Tech Section */}
       <section id="how-it-works" className="w-full max-w-5xl mx-auto px-6 py-32">

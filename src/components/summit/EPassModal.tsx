@@ -180,7 +180,7 @@ export default function EPassModal({ isOpen, onClose }: EPassModalProps) {
                       type="tel"
                       value={formData.phone}
                       onChange={handleChange}
-                      placeholder="+91 98765 43210"
+                      placeholder="+1 (555) 000-0000"
                       className="w-full bg-[#111] border border-[#333] text-white px-4 py-3 rounded-sm text-sm focus:outline-none focus:border-white transition-colors placeholder:text-[#444]"
                     />
                   </div>

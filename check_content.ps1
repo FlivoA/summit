@@ -1,9 +1,9 @@
-$resp = Invoke-WebRequest -Uri "https://summit.stage-x.space/events/bengaluru" -UseBasicParsing
+$resp = Invoke-WebRequest -Uri "https://summit.stage-x.space/events/dubai" -UseBasicParsing
 $html = $resp.Content
-if ($html -match "Cerebras") {
-    Write-Host "Found Cerebras!"
+if ($html -match "Meta") {
+    Write-Host "Found Meta!"
 } else {
-    Write-Host "Cerebras NOT found!"
+    Write-Host "Meta NOT found!"
 }
 if ($html -match "Anthropic") {
     Write-Host "Found Anthropic!"

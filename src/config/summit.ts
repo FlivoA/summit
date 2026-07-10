@@ -1,7 +1,7 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 export const summitConfig = {
   hero: {
-    preHeader: "THE PREMIER AI INFRASTRUCTURE SUMMIT • BENGALURU 2026",
+    preHeader: "THE PREMIER AI INFRASTRUCTURE SUMMIT • DUBAI 2026",
     headline: "Forward Deploy Any Frontier Models In Any Enterprise Space",
     subheadline: "Stop prototyping in isolation Join the top tier of VP Engineering and AI Architects to learn how to scale, orchestrate, and deploy multi-agent infrastructure directly into your CI/CD pipelines",
     techStack: "Master the autonomous stack featuring live integrations of:\nGoogle Antigravity | Claude 3.5 | GitHub Copilot | Fireworks AI",
@@ -11,7 +11,7 @@ export const summitConfig = {
   retrospective: {
     label: "A LEGACY OF EXCELLENCE",
     headline: "Following the overwhelming response from Enterprise AI summit SF-2025",
-    description: "Last year, the Forward Deploy Enterprises summit in San Francisco brought together the world's most elite AI engineers Tickets sold out in 72 hours with a waitlist of over 2,000 leaders We are bringing the same caliber of technical depth to Bengaluru",
+    description: "Last year, the Forward Deploy Enterprises summit in San Francisco brought together the world's most elite AI engineers Tickets sold out in 72 hours with a waitlist of over 2,000 leaders We are bringing the same caliber of technical depth to Dubai",
     stats: [
       { value: "500+", label: "VPs & Architects" },
       { value: "48", label: "Production Deployments" },

@@ -51,12 +51,12 @@ const currentEvent = JSON.parse(fs.readFileSync(currentEventPath, 'utf8'));
 currentEvent.speakers = speakers;
 fs.writeFileSync(currentEventPath, JSON.stringify(currentEvent, null, 2));
 
-// Update events-config.json for Bengaluru
+// Update events-config.json for Dubai
 const eventsConfigPath = './data/events-config.json';
 const eventsConfig = JSON.parse(fs.readFileSync(eventsConfigPath, 'utf8'));
-const bengaluruIndex = eventsConfig.events.findIndex(e => e.id === 'blr-2026');
-if (bengaluruIndex > -1) {
-  eventsConfig.events[bengaluruIndex].speakers = speakers;
+const dubaiIndex = eventsConfig.events.findIndex(e => e.id === 'dxb-2026');
+if (dubaiIndex > -1) {
+  eventsConfig.events[dubaiIndex].speakers = speakers;
   fs.writeFileSync(eventsConfigPath, JSON.stringify(eventsConfig, null, 2));
 }
 

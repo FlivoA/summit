@@ -2,11 +2,12 @@
   "series": "Forward Deploy Enterprise AI",
   "events": [
     {
-      "id": "blr-2026",
-      "name": "Forward Deploy Enterprise AI Summit, Bengaluru 2026",
-      "location": "Bengaluru, India",
-      "dateISO": "2026-08-01T09:00:00+05:30",
-      "displayDate": "August 1, 2026",
+      "id": "dxb-2026",
+      "name": "Forward Deploy Enterprise AI Summit, Dubai 2026",
+      "location": "Dubai, UAE",
+      "venue": "Dubai Internet City",
+      "dateISO": "2026-08-15T09:00:00+04:00",
+      "displayDate": "August 15, 2026",
       "expectations": [
         {
           "title": "The Sovereign Gateway",
@@ -122,21 +123,6 @@
           ]
         }
       ]
-    },
-    {
-      "id": "dxb-2026",
-      "name": "Forward Deploy Enterprise AI Summit, Dubai - 2026",
-      "location": "Dubai, UAE",
-      "venue": "Dubai Internet City",
-      "dateISO": "2026-08-15T09:00:00+04:00",
-      "displayDate": "August 15, 2026",
-      "expectations": [
-        "Sovereign AI & Data Residency: Architecting localized LLM deployments that comply with regional regulatory frameworks.",
-        "Agentic CI/CD Orchestration: Watch Antigravity generate and containerize microservices live on stage.",
-        "Edge Inference at Scale: Deploying open-source models with sub-second latency using Fireworks AI."
-      ],
-      "speakers": [],
-      "agendaItems": []
     },
     {
       "id": "sfo-2026",

@@ -21,7 +21,7 @@ export function GlobalFooter() {
             <ul className="space-y-3">
               <li><Link href="/docs" className="text-[#888888] hover:text-white text-sm transition-colors">Documentation</Link></li>
               <li><Link href="/api-references" target="_blank" className="text-[#888888] hover:text-white text-sm transition-colors">API Reference</Link></li>
-              <li><Link href="/events/bengaluru" className="text-[#888888] hover:text-white text-sm transition-colors">Global Summits</Link></li>
+              <li><Link href="/events/dubai" className="text-[#888888] hover:text-white text-sm transition-colors">Global Summits</Link></li>
             </ul>
           </div>
 
