@@ -15,7 +15,7 @@ export function GlobalHeader() {
           
           {/* Logo */}
           <div className="flex items-center">
-            <Link href="/" className="flex-shrink-0">
+            <Link href="https://stage-x.space" className="flex-shrink-0">
               <StageXLogo />
             </Link>
           </div>

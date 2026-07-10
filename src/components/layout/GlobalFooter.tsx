@@ -10,7 +10,9 @@ export function GlobalFooter() {
           
           <div className="col-span-1 md:col-span-1">
             <div className="mb-4">
-              <StageXLogo />
+              <Link href="https://stage-x.space" className="inline-block">
+                <StageXLogo />
+              </Link>
             </div>
             <p className="text-[#777777] text-sm leading-relaxed">
               Forward Deploy Enterprise Infrastructure Space Anywhere

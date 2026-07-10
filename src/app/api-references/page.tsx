@@ -7,7 +7,7 @@ export default function ApiReferencesPage() {
       {/* Sidebar - Sticky */}
       <div className="hidden lg:flex flex-col w-72 border-r border-[#222] bg-[#0A0A0A] fixed top-0 left-0 h-screen overflow-y-auto z-20">
         <div className="flex h-16 shrink-0 items-center border-b border-[#222] px-6">
-          <Link href="/" className="text-xl font-bold uppercase tracking-widest text-white">Stage-X API</Link>
+          <Link href="https://stage-x.space" className="text-xl font-bold uppercase tracking-widest text-white">Stage-X API</Link>
         </div>
         <div className="flex-1 py-6">
           <div className="mb-2 px-6 text-xs font-semibold tracking-widest text-[#666] uppercase">Overview</div>
@@ -31,7 +31,7 @@ export default function ApiReferencesPage() {
       {/* Main Content — offset by sidebar width */}
       <div className="flex-1 lg:ml-72">
         <div className="sticky top-0 z-10 flex h-16 items-center justify-between border-b border-[#222] bg-[#0A0A0A] px-6 lg:hidden">
-          <Link href="/" className="text-xl font-bold uppercase tracking-widest text-white">Stage-X API</Link>
+          <Link href="https://stage-x.space" className="text-xl font-bold uppercase tracking-widest text-white">Stage-X API</Link>
         </div>
         
         <main className="max-w-4xl mx-auto px-6 lg:px-12 py-16">
