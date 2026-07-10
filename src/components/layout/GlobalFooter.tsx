@@ -1,5 +1,6 @@
 import React from 'react';
 import Link from 'next/link';
+import { StageXLogo } from '@/components/ui/StageXLogo';
 
 export function GlobalFooter() {
   return (
@@ -8,7 +9,9 @@ export function GlobalFooter() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-8 mb-12">
           
           <div className="col-span-1 md:col-span-1">
-            <h3 className="text-white text-lg font-bold tracking-widest uppercase mb-4">Stage-X</h3>
+            <div className="mb-4">
+              <StageXLogo />
+            </div>
             <p className="text-[#777777] text-sm leading-relaxed">
               Forward Deploy Enterprise Infrastructure Space Anywhere
             </p>
