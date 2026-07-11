@@ -4,6 +4,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { GlobalHeader } from "@/components/layout/GlobalHeader";
 import { GlobalFooter } from "@/components/layout/GlobalFooter";
+import { BionicReader } from "@/components/providers/BionicReader";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -31,11 +32,13 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-[#000000]">
-        <GlobalHeader />
-        <main className="flex-grow">
-          {children}
-        </main>
-        <GlobalFooter />
+        <BionicReader>
+          <GlobalHeader />
+          <main className="flex-grow">
+            {children}
+          </main>
+          <GlobalFooter />
+        </BionicReader>
       </body>
     </html>
   );

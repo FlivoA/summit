@@ -8,7 +8,31 @@ import ReactFlow, {
   Handle,
 } from 'reactflow';
 import 'reactflow/dist/style.css';
-import { Play } from 'lucide-react';
+
+const renderBoldFirstLetters = (text: string) => {
+  if (!text) return null;
+  return text.split(/(\s+)/).map((part, index) => {
+    if (/^\s+$/.test(part)) {
+      return <span key={index}>{part}</span>;
+    }
+    const firstLetterMatch = part.match(/[a-zA-Z]/);
+    if (!firstLetterMatch) {
+      return <span key={index}>{part}</span>;
+    }
+    const firstLetterIdx = firstLetterMatch.index!;
+    const before = part.substring(0, firstLetterIdx);
+    const letter = part.substring(firstLetterIdx, firstLetterIdx + 1);
+    const after = part.substring(firstLetterIdx + 1);
+    
+    return (
+      <span key={index}>
+        {before}
+        <strong className="font-extrabold text-white">{letter}</strong>
+        {after}
+      </span>
+    );
+  });
+};
 
 const TerminalNode = ({ data }: any) => {
   const isError = data.isError;
@@ -31,7 +55,7 @@ const TerminalNode = ({ data }: any) => {
   return (
     <div className={`px-4 py-3 border ${borderColor} ${textColor} ${shadow} bg-slate-950/90 backdrop-blur-md font-mono text-[11px] uppercase tracking-wider font-semibold whitespace-nowrap min-w-[140px] text-center`}>
       <Handle type="target" position={Position.Left} className="!bg-slate-700 !w-1.5 !h-1.5 !rounded-none !border-none !-left-1" />
-      <div>{data.label}</div>
+      <div className="inline-flex justify-center items-center">{renderBoldFirstLetters(data.label)}</div>
       <Handle type="source" position={Position.Right} className="!bg-slate-700 !w-1.5 !h-1.5 !rounded-none !border-none !-right-1" />
     </div>
   );
@@ -103,15 +127,77 @@ const Dags = [
   }
 ];
 
-export default function WorkflowDAG({ activeIndex = 0, className = "h-[380px]" }: { activeIndex?: number; className?: string }) {
+const LegacyDags = [
+  // 0: Real Estate
+  {
+    nodes: [
+      { id: 'l0-1', type: 'terminal', position: { x: 0, y: 100 }, data: { label: 'Paper Filing' } },
+      { id: 'l0-2', type: 'terminal', position: { x: 220, y: 100 }, data: { label: 'Manual Postal Mail' } },
+      { id: 'l0-3', type: 'terminal', position: { x: 460, y: 100 }, data: { label: 'Zoning Index Search' } },
+      { id: 'l0-4', type: 'terminal', position: { x: 700, y: 100 }, data: { label: 'Legal Audit Delay' } },
+      { id: 'l0-5', type: 'terminal', position: { x: 920, y: 100 }, data: { label: '18-Month Backlog', isError: true } },
+    ],
+    edges: [
+      { id: 'el0-1', source: 'l0-1', target: 'l0-2', data: { step: 1 } },
+      { id: 'el0-2', source: 'l0-2', target: 'l0-3', data: { step: 2 } },
+      { id: 'el0-3', source: 'l0-3', target: 'l0-4', data: { step: 3 } },
+      { id: 'el0-4', source: 'l0-4', target: 'l0-5', data: { step: 4 } },
+    ]
+  },
+  // 1: Manufacturing
+  {
+    nodes: [
+      { id: 'l1-1', type: 'terminal', position: { x: 0, y: 100 }, data: { label: 'Tool Fracture' } },
+      { id: 'l1-2', type: 'terminal', position: { x: 240, y: 100 }, data: { label: 'Production Stop' } },
+      { id: 'l1-3', type: 'terminal', position: { x: 480, y: 100 }, data: { label: 'Pager Alert' } },
+      { id: 'l1-4', type: 'terminal', position: { x: 720, y: 100 }, data: { label: 'Engineer Arrival' } },
+      { id: 'l1-5', type: 'terminal', position: { x: 960, y: 100 }, data: { label: 'Critical Downtime', isError: true } },
+    ],
+    edges: [
+      { id: 'el1-1', source: 'l1-1', target: 'l1-2', data: { step: 1 } },
+      { id: 'el1-2', source: 'l1-2', target: 'l1-3', data: { step: 2 } },
+      { id: 'el1-3', source: 'l1-3', target: 'l1-4', data: { step: 3 } },
+      { id: 'el1-4', source: 'l1-4', target: 'l1-5', data: { step: 4 } },
+    ]
+  },
+  // 2: Energy
+  {
+    nodes: [
+      { id: 'l2-1', type: 'terminal', position: { x: 0, y: 100 }, data: { label: 'Peak Thermal Load' } },
+      { id: 'l2-2', type: 'terminal', position: { x: 240, y: 100 }, data: { label: 'Cloud Sync (15m Latency)' } },
+      { id: 'l2-3', type: 'terminal', position: { x: 500, y: 100 }, data: { label: 'Static dashboard' } },
+      { id: 'l2-4', type: 'terminal', position: { x: 740, y: 100 }, data: { label: 'Manual Operator Delay' } },
+      { id: 'l2-5', type: 'terminal', position: { x: 980, y: 100 }, data: { label: 'Energy Wastage Alert', isError: true } },
+    ],
+    edges: [
+      { id: 'el2-1', source: 'l2-1', target: 'l2-2', data: { step: 1 } },
+      { id: 'el2-2', source: 'l2-2', target: 'l2-3', data: { step: 2 } },
+      { id: 'el2-3', source: 'l2-3', target: 'l2-4', data: { step: 3 } },
+      { id: 'el2-4', source: 'l2-4', target: 'l2-5', data: { step: 4 } },
+    ]
+  }
+];
+
+export default function WorkflowDAG({ 
+  activeIndex = 0, 
+  className = "h-[380px]",
+  isLegacy = false 
+}: { 
+  activeIndex?: number; 
+  className?: string;
+  isLegacy?: boolean;
+}) {
   const [currentStep, setCurrentStep] = useState(1);
 
-  const dag = useMemo(() => Dags[activeIndex] || Dags[0], [activeIndex]);
+  const dag = useMemo(() => {
+    const list = isLegacy ? LegacyDags : Dags;
+    return list[activeIndex] || list[0];
+  }, [activeIndex, isLegacy]);
 
   useEffect(() => {
     setCurrentStep(1);
     
-    const maxSteps = 6; 
+    const maxSteps = isLegacy ? 5 : 6; 
     const interval = setInterval(() => {
       setCurrentStep((prev) => {
         if (prev >= maxSteps) {
@@ -122,27 +208,32 @@ export default function WorkflowDAG({ activeIndex = 0, className = "h-[380px]" }
     }, 1000);
 
     return () => clearInterval(interval);
-  }, [activeIndex]);
+  }, [activeIndex, isLegacy]);
 
   const edges = useMemo(() => {
     return dag.edges.map((e) => {
-      const step = e.data?.step || 0;
-      const isErrorPath = e.data?.isErrorPath;
-      const isSuccessPath = e.data?.isSuccessPath;
+      const data = e.data as any;
+      const step = data?.step || 0;
+      const isErrorPath = data?.isErrorPath;
+      const isSuccessPath = data?.isSuccessPath;
 
       const isActive = step <= currentStep && currentStep > 0;
       
       let color = '#334155'; // Slate 700 default
       if (isActive) {
-        if (isErrorPath) color = '#f59e0b'; // Amber
-        else if (isSuccessPath) color = '#10b981'; // Emerald
-        else color = '#38bdf8'; // Sky blue for intermediate steps
+        if (isLegacy) {
+          color = e.target.endsWith('-5') ? '#f59e0b' : '#b45309'; // Amber warning paths
+        } else {
+          if (isErrorPath) color = '#f59e0b'; // Amber
+          else if (isSuccessPath) color = '#10b981'; // Emerald
+          else color = '#38bdf8'; // Sky blue
+        }
       }
 
       return {
         ...e,
         type: 'smoothstep',
-        animated: isActive && currentStep === step, // Only visually animate the leading edge
+        animated: isActive && currentStep === step,
         style: {
           stroke: color,
           strokeWidth: isActive ? 2 : 1.5,
@@ -155,7 +246,7 @@ export default function WorkflowDAG({ activeIndex = 0, className = "h-[380px]" }
         },
       };
     });
-  }, [dag, currentStep]);
+  }, [dag, currentStep, isLegacy]);
 
   return (
     <div className={`w-full relative rounded-xl border border-slate-800 bg-slate-950/80 overflow-hidden mt-6 mb-4 ${className}`}>

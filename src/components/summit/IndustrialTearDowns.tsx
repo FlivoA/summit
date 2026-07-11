@@ -148,12 +148,16 @@ function WorkflowCard({
               className="flex flex-col flex-grow"
             >
               <h4 className="text-[10px] font-mono tracking-widest text-[#888888] mb-3 uppercase flex items-center gap-2">
-                <div className="w-1.5 h-1.5 bg-white animate-pulse" />
+                <div className="w-1.5 h-1.5 bg-[#f59e0b] animate-pulse" />
                 The Problem
               </h4>
-              <p className="text-[#CCCCCC] text-sm leading-relaxed">
+              <p className="text-[#CCCCCC] text-sm leading-relaxed mb-4">
                 {item.bottleneck}
               </p>
+
+              <div className="mt-auto">
+                <WorkflowDAG activeIndex={index} className="h-[200px]" isLegacy={true} />
+              </div>
             </motion.div>
           ) : (
             <motion.div
