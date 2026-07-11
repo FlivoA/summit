@@ -1,5 +1,5 @@
 'use client';
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 interface EPassModalProps {
@@ -17,6 +17,11 @@ export default function EPassModal({ isOpen, onClose }: EPassModalProps) {
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const modalViewportRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (isOpen) modalViewportRef.current?.scrollTo({ top: 0 });
+  }, [isOpen]);
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     setFormData((prev) => ({ ...prev, [e.target.name]: e.target.value }));
@@ -63,7 +68,8 @@ export default function EPassModal({ isOpen, onClose }: EPassModalProps) {
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.2 }}
-          className="fixed inset-0 z-[100] flex items-start justify-center overflow-y-auto bg-black/80 px-4 py-4 backdrop-blur-sm sm:items-center"
+          ref={modalViewportRef}
+          className="fixed inset-0 z-[100] flex items-start justify-center overflow-y-auto overscroll-contain bg-black/80 px-4 py-4 backdrop-blur-sm sm:items-center"
           onClick={handleClose}
         >
           {/* Modal */}
