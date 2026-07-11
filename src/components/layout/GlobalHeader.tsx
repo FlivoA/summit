@@ -1,12 +1,15 @@
 "use client";
 
-import React from 'react';
+import React, { useState } from 'react';
 import Link from 'next/link';
 import { StageXLogo } from '@/components/ui/StageXLogo';
+import EPassModal from '@/components/summit/EPassModal';
 
 export function GlobalHeader() {
+  const [isModalOpen, setIsModalOpen] = useState(false);
+
   const handleLoginClick = () => {
-    alert("Console access is currently restricted to early-access partners. Please join the waitlist.");
+    setIsModalOpen(true);
   };
 
   return (
@@ -31,6 +34,7 @@ export function GlobalHeader() {
           </div>
 
         </div>
+        <EPassModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
     </header>
   );
 }

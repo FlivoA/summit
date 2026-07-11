@@ -19,10 +19,7 @@ export function HeroSection({ eventDetails }: { eventDetails: any }) {
         transition={{ duration: 0.8 }}
         className="max-w-4xl mx-auto z-10"
       >
-        <p className="text-xs md:text-sm tracking-[0.2em] text-[#999] font-semibold mb-6">
-          {summitConfig.hero.preHeader}
-        </p>
-        
+
         <motion.h1 
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
