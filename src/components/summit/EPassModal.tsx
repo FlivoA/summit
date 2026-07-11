@@ -63,19 +63,16 @@ export default function EPassModal({ isOpen, onClose }: EPassModalProps) {
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.2 }}
-          className="fixed inset-0 z-[100] flex items-start justify-center overflow-y-auto px-4 py-4 sm:items-center"
+          className="fixed inset-0 z-[100] flex items-start justify-center overflow-y-auto bg-black/80 px-4 py-4 backdrop-blur-sm sm:items-center"
           onClick={handleClose}
         >
-          {/* Backdrop */}
-          <div className="absolute inset-0 bg-black/80 backdrop-blur-sm" />
-
           {/* Modal */}
           <motion.div
             initial={{ opacity: 0, scale: 0.95, y: 20 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.95, y: 20 }}
             transition={{ duration: 0.3, ease: 'easeOut' }}
-            className="relative my-auto w-full max-w-lg max-h-[calc(100dvh-2rem)] overflow-y-auto overscroll-contain bg-[#0A0A0A] border border-[#333] rounded-sm shadow-[0_0_60px_rgba(255,255,255,0.05)]"
+            className="relative w-full max-w-lg bg-[#0A0A0A] border border-[#333] rounded-sm shadow-[0_0_60px_rgba(255,255,255,0.05)]"
             onClick={(e) => e.stopPropagation()}
           >
             {/* Close button */}
