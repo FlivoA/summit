@@ -1,6 +1,7 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import { createPortal } from 'react-dom';
 
 interface EPassModalProps {
   isOpen: boolean;
@@ -60,7 +61,9 @@ export default function EPassModal({ isOpen, onClose }: EPassModalProps) {
     }, 300);
   };
 
-  return (
+  if (typeof document === 'undefined') return null;
+
+  return createPortal(
     <AnimatePresence>
       {isOpen && (
         <motion.div
@@ -244,6 +247,7 @@ export default function EPassModal({ isOpen, onClose }: EPassModalProps) {
           </motion.div>
         </motion.div>
       )}
-    </AnimatePresence>
+    </AnimatePresence>,
+    document.body
   );
 }
