@@ -6,7 +6,7 @@ export const summitConfig = {
     subheadline: "Stop prototyping in isolation Join the top tier of VP Engineering and AI Architects to learn how to scale, orchestrate, and deploy multi-agent infrastructure directly into your CI/CD pipelines",
     techStack: "Master the autonomous stack featuring live integrations of:\nGoogle Antigravity | Claude 3.5 | GitHub Copilot | Fireworks AI",
     cta: "Apply for E-PASS",
-    ctaMicrocopy: "Space is strictly limited to 250 engineering leaders Approvals are processed within 48 hours"
+    ctaMicrocopy: "Space is strictly limited to 250 leaders Approvals are processed within 48 hours"
   },
   retrospective: {
     label: "A LEGACY OF EXCELLENCE",

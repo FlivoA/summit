@@ -39,9 +39,9 @@ export function GlobalFooter() {
             &copy; {new Date().getFullYear()} Stage-X Systems. All rights reserved.
           </p>
           <div className="flex gap-4">
-            <Link href="#" className="text-[#666666] hover:text-white text-sm transition-colors">X / Twitter</Link>
-            <Link href="#" className="text-[#666666] hover:text-white text-sm transition-colors">GitHub</Link>
-            <Link href="#" className="text-[#666666] hover:text-white text-sm transition-colors">Discord</Link>
+            <Link href="https://x.com/StageXSpace" target="_blank" rel="noopener noreferrer" className="text-[#666666] hover:text-white text-sm transition-colors">X / Twitter</Link>
+            <Link href="https://github.com/StageXSpace" target="_blank" rel="noopener noreferrer" className="text-[#666666] hover:text-white text-sm transition-colors">GitHub</Link>
+            <Link href="https://discord.gg/dajd6BmDZ" target="_blank" rel="noopener noreferrer" className="text-[#666666] hover:text-white text-sm transition-colors">Discord</Link>
           </div>
         </div>
       </div>
