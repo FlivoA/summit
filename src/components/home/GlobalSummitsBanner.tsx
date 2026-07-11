@@ -9,7 +9,7 @@ export function GlobalSummitsBanner() {
           <span className="text-[#666]">Summits</span>
         </h2>
         <p className="text-[#888] tracking-widest uppercase text-sm mb-10">
-          Dubai • San Francisco • London • Singapore
+          San Francisco • Dubai • London • Singapore
         </p>
       </div>
       <div className="flex justify-center mt-auto">
