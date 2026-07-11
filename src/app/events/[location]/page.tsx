@@ -92,6 +92,20 @@ export default async function LocationEventPage({ params }: { params: Promise<{ 
           <ScheduleTimeline agendaItems={activeEvent.agendaItems} />
         )}
         
+        {/* Team Workspace Section */}
+        <section className="py-16 bg-black border-t border-[#222]">
+          <div className="max-w-6xl mx-auto px-4">
+            <div className="border border-[#222] overflow-hidden bg-[#050505] rounded-sm">
+              <img 
+                src="/images/team_workspace.jpg" 
+                alt="Stage-X Space Team Workspace" 
+                className="w-full h-auto object-cover opacity-90 filter grayscale"
+                loading="lazy"
+              />
+            </div>
+          </div>
+        </section>
+
         <RegistrationForm />
       </main>
     </div>
