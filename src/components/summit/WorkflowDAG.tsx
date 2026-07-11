@@ -21,13 +21,13 @@ const renderBoldFirstLetters = (text: string) => {
     }
     const firstLetterIdx = firstLetterMatch.index!;
     const before = part.substring(0, firstLetterIdx);
-    const letter = part.substring(firstLetterIdx, firstLetterIdx + 1);
+    const letter = part.substring(firstLetterIdx, firstLetterIdx + 1).toUpperCase();
     const after = part.substring(firstLetterIdx + 1);
     
     return (
       <span key={index}>
         {before}
-        <strong className="font-extrabold text-white">{letter}</strong>
+        <strong className="font-bold">{letter}</strong>
         {after}
       </span>
     );

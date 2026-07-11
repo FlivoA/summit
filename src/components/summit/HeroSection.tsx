@@ -56,7 +56,7 @@ export function HeroSection({ eventDetails }: { eventDetails: any }) {
           </div>
           <button
             onClick={() => setIsModalOpen(true)}
-            className="px-10 py-4 bg-white text-black font-bold uppercase tracking-wider rounded-sm transition-all shadow-[0_0_20px_rgba(255,255,255,0.3)] hover:shadow-[0_0_30px_rgba(255,255,255,0.6)]"
+            className="px-10 py-4 bg-white text-black font-bold uppercase tracking-wider rounded-sm transition-all hover:bg-[#DDD]"
           >
             {summitConfig.hero.cta}
           </button>

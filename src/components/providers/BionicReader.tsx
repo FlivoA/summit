@@ -17,26 +17,18 @@ export function BionicReader({ children }: { children: React.ReactNode }) {
         if (['script', 'style', 'code', 'pre', 'textarea', 'input', 'button', 'noscript'].includes(parentName)) {
           return;
         }
-        // Avoid modifying already bionicified elements
-        if (parent.nodeName.toLowerCase() === 'span' && (parent as Element).getAttribute('data-bionic') === 'true') {
-          return;
-        }
-        if (parent.nodeName.toLowerCase() === 'strong' && parent.parentElement?.nodeName.toLowerCase() === 'span' && parent.parentElement.getAttribute('data-bionic') === 'true') {
-          return;
-        }
 
-        const span = document.createElement('span');
-        span.setAttribute('data-bionic', 'true');
-        const html = text.replace(/([a-zA-Z0-9])/g, (match, p1, offset, string) => {
+        const newText = text.replace(/([a-zA-Z0-9])/g, (match, p1, offset, string) => {
           const prevChar = offset > 0 ? string.charAt(offset - 1) : '';
           if (!prevChar.match(/[a-zA-Z0-9]/)) {
-            return `<strong class="font-bold text-white">${match}</strong>`;
+            return match.toUpperCase();
           }
           return match;
         });
 
-        span.innerHTML = html;
-        parent.replaceChild(span, node);
+        if (node.nodeValue !== newText) {
+          node.nodeValue = newText;
+        }
       }
     };
 
