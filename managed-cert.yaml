@@ -1,9 +1,0 @@
-apiVersion: networking.gke.io/v1
-kind: ManagedCertificate
-metadata:
-  name: stage-x-space-cert-root-v4
-spec:
-  domains:
-    - stage-x.space
-    - www.stage-x.space
-    - summit.stage-x.space
