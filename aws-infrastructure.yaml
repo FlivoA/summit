@@ -46,6 +46,38 @@ Resources:
               StringEquals:
                 'AWS:SourceArn': !Sub 'arn:aws:cloudfront::${AWS::AccountId}:distribution/${CloudFrontDistribution}'
 
+  # CloudFront Routing Function
+  SummitRouterFunction:
+    Type: 'AWS::CloudFront::Function'
+    Properties:
+      Name: !Sub '${ProjectName}-Router'
+      AutoPublish: true
+      FunctionConfig:
+        Comment: 'Routes summit domain and appends .html'
+        Runtime: cloudfront-js-1.0
+      FunctionCode: |
+        function handler(event) {
+            var request = event.request;
+            var host = request.headers.host ? request.headers.host.value : '';
+            if (!request.uri.includes('.')) {
+                if (request.uri.endsWith('/')) {
+                    request.uri = request.uri + 'index.html';
+                } else {
+                    request.uri = request.uri + '.html';
+                }
+            }
+            if (host === 'summit.stage-x.space') {
+                if (!request.uri.startsWith('/events/')) {
+                    if (request.uri === '/index.html') {
+                        request.uri = '/summit.html';
+                    } else if (!request.uri.startsWith('/summit')) {
+                        request.uri = '/summit' + request.uri;
+                    }
+                }
+            }
+            return request;
+        }
+
   # CloudFront Distribution
   CloudFrontDistribution:
     Type: 'AWS::CloudFront::Distribution'
@@ -68,6 +100,9 @@ Resources:
             QueryString: false
             Cookies:
               Forward: 'none'
+          FunctionAssociations:
+            - EventType: viewer-request
+              FunctionARN: !GetAtt SummitRouterFunction.FunctionARN
         CustomErrorResponses:
           - ErrorCode: 404
             ResponsePagePath: '/404.html'
