@@ -165,6 +165,129 @@
       ],
       "speakers": [],
       "agendaItems": []
+    },
+    {
+      "id": "nyc-2026",
+      "name": "Forward Deploy Enterprise AI Summit, New York 2026",
+      "location": "New York, USA",
+      "venue": "Javits Center",
+      "dateISO": "2026-12-10T09:00:00-05:00",
+      "displayDate": "December 10, 2026",
+      "expectations": [
+        {
+          "title": "The Sovereign Gateway",
+          "sector": "Commercial Real Estate & Compliance",
+          "bottleneck": "18-month pre-construction delays caused by manual auditing of 1,000-page Environmental Impact Reports and localized zoning codes.",
+          "blueprint": "Air-gapped, localized AI clusters autonomously ingest municipal codes and cross-reference CAD files to flag zoning violations in seconds, entirely within a sovereign data boundary.",
+          "stack": [
+            "Claude 3.5",
+            "Antigravity"
+          ]
+        },
+        {
+          "title": "Edge-Compute DevSecOps",
+          "sector": "Precision Manufacturing & Heavy Industry",
+          "bottleneck": "Critical downtime triggered by micro-fractures in robotic tooling. Human engineers manually review acoustic sensor data while production lines bleed capital.",
+          "blueprint": "Ultra-low latency inference models process sensor data at the edge in under 200ms, autonomously recalibrating robotic tolerances and executing smart contracts to reroute backup materials.",
+          "stack": [
+            "Fireworks AI",
+            "Antigravity"
+          ]
+        },
+        {
+          "title": "Thermodynamic Grid Orchestration",
+          "sector": "Energy Grid & Resource Management",
+          "bottleneck": "Reliance on high-latency, predictive cloud dashboards for load balancing. Human operators fail to react to millisecond weather fluctuations, resulting in energy waste.",
+          "blueprint": "Multi-agent loops sitting directly on decentralized grid infrastructure autonomously buy, store, and deploy power across micro-grids based on real-time thermodynamic demands.",
+          "stack": [
+            "Claude 3.5",
+            "Fireworks AI",
+            "Antigravity"
+          ]
+        }
+      ],
+      "speakers": [
+        {
+          "entity": "Google Cloud",
+          "technology": "Antigravity",
+          "role": "Cyber-Physical Orchestration",
+          "deliverable": "Managing thermodynamic efficiency of multi-agent workloads on edge hardware."
+        },
+        {
+          "entity": "Anthropic",
+          "technology": "Claude 3.5",
+          "role": "Autonomous Reasoning Engine",
+          "deliverable": "Parsing unstructured compliance documentation for deterministic hardware routing."
+        },
+        {
+          "entity": "Fireworks AI",
+          "technology": "FireAttention",
+          "role": "Ultra-Low Latency Inference",
+          "deliverable": "Achieving sub-50ms inference on 70B parameter models for live manufacturing control."
+        },
+        {
+          "entity": "NVIDIA",
+          "technology": "NIM & TensorRT",
+          "role": "Physical Layer Acceleration",
+          "deliverable": "Optimizing GPU utilization and memory bandwidth for sovereign edge clusters."
+        },
+        {
+          "entity": "Meta",
+          "technology": "Llama 3 400B+",
+          "role": "Open Weights Foundation",
+          "deliverable": "Providing the base foundational weights for localized physical orchestration tuning."
+        },
+        {
+          "entity": "OpenAI",
+          "technology": "GPT-4o",
+          "role": "Multimodal Sensor Fusion",
+          "deliverable": "Ingesting raw visual and acoustic sensor data for real-time anomaly detection."
+        },
+        {
+          "entity": "Google DeepMind",
+          "technology": "Gemini 1.5 Pro",
+          "role": "Million-Token Context",
+          "deliverable": "Maintaining massive context windows for complex industrial supply chain logic."
+        }
+      ],
+      "agendaItems": [
+        {
+          "time": "09:00 AM",
+          "title": "The Sovereign Gateway: Real Estate & Compliance",
+          "description": "How to architect air-gapped, sovereign AI clusters that autonomously ingest municipal zoning codes and 1,000-page environmental impact reports",
+          "techUsed": [
+            "Data Residency",
+            "Air-gapped Auditing"
+          ]
+        },
+        {
+          "time": "11:00 AM",
+          "title": "Edge-Compute DevSecOps: Precision Manufacturing",
+          "description": "Securing pipelines that talk directly to factory floors bypassing cloud latency to recalibrate robotic tooling instantly",
+          "techUsed": [
+            "Zero-Latency",
+            "Physical Security"
+          ]
+        },
+        {
+          "time": "02:00 PM",
+          "title": "Thermodynamic Grid Orchestration: Energy & Load Balancing",
+          "description": "A multi-agent orchestration loop autonomously buying, storing, and routing energy across micro-grids based on millisecond fluctuations",
+          "techUsed": [
+            "Multi-Agent",
+            "Complex Reasoning"
+          ]
+        },
+        {
+          "time": "04:00 PM",
+          "title": "The Rapid Autonomous Build (Live On-Stage)",
+          "description": "Watch a masterclass in rapid prototyping as lead engineers deploy natural-language agents to dynamically generate the secure infrastructure and orchestration code needed for these physical workflows",
+          "techUsed": [
+            "Antigravity",
+            "Infrastructure Deployment"
+          ]
+        }
+      ]
     }
   ]
 }
