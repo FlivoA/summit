@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: { params: Promise<{ location:
   const configData = JSON.parse(fileContents);
   
   const activeEvent = configData.events.find((e: any) => 
-    e.location.split(',')[0].trim().toLowerCase() === location.toLowerCase()
+    e.location.split(',')[0].trim().toLowerCase() === decodeURIComponent(location).toLowerCase()
   );
 
   if (!activeEvent) return {};
@@ -67,7 +67,7 @@ export default async function LocationEventPage({ params }: { params: Promise<{ 
   const configData = JSON.parse(fileContents);
   
   const activeEvent = configData.events.find((e: any) => 
-    e.location.split(',')[0].trim().toLowerCase() === location.toLowerCase()
+    e.location.split(',')[0].trim().toLowerCase() === decodeURIComponent(location).toLowerCase()
   );
 
   if (!activeEvent) {
