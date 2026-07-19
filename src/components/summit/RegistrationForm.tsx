@@ -35,7 +35,7 @@ export function RegistrationForm() {
               <div className="text-center mb-10">
                 <h3 className="text-2xl md:text-3xl font-bold text-white mb-4 uppercase tracking-tight">Contact Us</h3>
                 <p className="text-[#888] text-sm leading-relaxed max-w-xl mx-auto">
-                  Please provide your details and query below Our engineering team will get back to you shortly
+                  Please provide your details and query below. Our team will get back to you shortly
                 </p>
               </div>
 
