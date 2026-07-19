@@ -59,6 +59,7 @@ Resources:
         function handler(event) {
             var request = event.request;
             var host = request.headers.host ? request.headers.host.value : '';
+            
             if (!request.uri.includes('.')) {
                 if (request.uri.endsWith('/')) {
                     request.uri = request.uri + 'index.html';
@@ -66,8 +67,9 @@ Resources:
                     request.uri = request.uri + '.html';
                 }
             }
+            
             if (host === 'summit.stage-x.space') {
-                if (!request.uri.startsWith('/events/')) {
+                if (!request.uri.startsWith('/events/') && !request.uri.startsWith('/_next/') && !request.uri.startsWith('/images/') && !request.uri.startsWith('/api-references')) {
                     if (request.uri === '/index.html') {
                         request.uri = '/summit.html';
                     } else if (!request.uri.startsWith('/summit')) {
@@ -75,6 +77,7 @@ Resources:
                     }
                 }
             }
+            
             return request;
         }
 
