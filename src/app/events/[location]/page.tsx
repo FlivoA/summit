@@ -11,6 +11,7 @@ import { RegistrationForm } from '@/components/summit/RegistrationForm';
 import { LocalEventSchema } from '@/components/seo/LocalEventSchema';
 import { GenerativeSeoBlock } from '@/components/seo/GenerativeSeoBlock';
 import { notFound } from 'next/navigation';
+import { createSlug } from '@/lib/event-utils';
 
 export async function generateStaticParams() {
   const filePath = path.join(process.cwd(), 'data', 'events-config.json');
@@ -18,7 +19,7 @@ export async function generateStaticParams() {
   const configData = JSON.parse(fileContents);
   
   return configData.events.map((event: any) => ({
-    location: event.location.split(',')[0].trim().toLowerCase(),
+    location: createSlug(event.location),
   }));
 }
 
@@ -30,7 +31,7 @@ export async function generateMetadata({ params }: { params: Promise<{ location:
   const configData = JSON.parse(fileContents);
   
   const activeEvent = configData.events.find((e: any) => 
-    e.location.split(',')[0].trim().toLowerCase() === decodeURIComponent(location).toLowerCase()
+    createSlug(e.location) === decodeURIComponent(location).toLowerCase()
   );
 
   if (!activeEvent) return {};
@@ -67,7 +68,7 @@ export default async function LocationEventPage({ params }: { params: Promise<{ 
   const configData = JSON.parse(fileContents);
   
   const activeEvent = configData.events.find((e: any) => 
-    e.location.split(',')[0].trim().toLowerCase() === decodeURIComponent(location).toLowerCase()
+    createSlug(e.location) === decodeURIComponent(location).toLowerCase()
   );
 
   if (!activeEvent) {

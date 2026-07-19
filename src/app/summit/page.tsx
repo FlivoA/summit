@@ -1,7 +1,7 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import { promises as fs } from 'fs';
 import path from 'path';
-import { getActiveEvent } from '@/lib/event-utils';
+import { getActiveEvent, createSlug } from '@/lib/event-utils';
 import { redirect } from 'next/navigation';
 
 export default async function SummitPage() {
@@ -10,7 +10,7 @@ export default async function SummitPage() {
   const configData = JSON.parse(fileContents);
   const activeEvent = getActiveEvent(configData);
   
-  const citySlug = activeEvent.location.split(',')[0].trim().toLowerCase();
+  const citySlug = createSlug(activeEvent.location);
   
   // Permanent redirect (308) to the canonical local SEO page
   redirect(`/events/${citySlug}`);

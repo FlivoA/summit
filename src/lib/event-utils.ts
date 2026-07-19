@@ -13,3 +13,7 @@ export function getActiveEvent(eventsConfig: any) {
   // Fallback to the last event in the list if all are past
   return eventsConfig.events[eventsConfig.events.length - 1];
 }
+
+export function createSlug(location: string) {
+  return location.split(',')[0].trim().toLowerCase().replace(/\s+/g, '-');
+}
